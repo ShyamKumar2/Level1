@@ -1,0 +1,13 @@
+{
+  "model": "demo-model",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is JSON?"
+    },
+    {
+      "role": "assistant",
+      "content": "A text format for dicts and lists."
+    }
+  ]
+}
