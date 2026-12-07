@@ -1,0 +1,936 @@
+[
+  {
+    "order_id": "A1001",
+    "customer_id": "C106",
+    "status": "processing",
+    "items": [
+      {
+        "sku": "LM-07",
+        "name": "Desk lamp",
+        "qty": 1,
+        "price": 24.0
+      },
+      {
+        "sku": "BL-12",
+        "name": "Blender",
+        "qty": 1,
+        "price": 39.95
+      }
+    ],
+    "total": 63.95,
+    "currency": "GBP",
+    "placed_at": "2026-11-17T06:00",
+    "shipped_at": null,
+    "delivered_at": null,
+    "carrier": null
+  },
+  {
+    "order_id": "A1002",
+    "customer_id": "C143",
+    "status": "cancelled",
+    "items": [
+      {
+        "sku": "KT-11",
+        "name": "Electric kettle",
+        "qty": 1,
+        "price": 34.5
+      },
+      {
+        "sku": "BL-12",
+        "name": "Blender",
+        "qty": 1,
+        "price": 39.95
+      }
+    ],
+    "total": 74.45,
+    "currency": "GBP",
+    "placed_at": "2026-11-22T13:00",
+    "shipped_at": null,
+    "delivered_at": null,
+    "carrier": null
+  },
+  {
+    "order_id": "A1003",
+    "customer_id": "C115",
+    "status": "shipped",
+    "items": [
+      {
+        "sku": "AF-22",
+        "name": "Air fryer",
+        "qty": 1,
+        "price": 79.0
+      },
+      {
+        "sku": "VC-15",
+        "name": "Cordless vacuum",
+        "qty": 2,
+        "price": 149.0
+      }
+    ],
+    "total": 377.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-16T19:00",
+    "shipped_at": "2026-11-18T19:00",
+    "delivered_at": null,
+    "carrier": "DPD"
+  },
+  {
+    "order_id": "A1004",
+    "customer_id": "C138",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "SP-31",
+        "name": "Bluetooth speaker",
+        "qty": 1,
+        "price": 45.0
+      },
+      {
+        "sku": "BL-12",
+        "name": "Blender",
+        "qty": 1,
+        "price": 39.95
+      },
+      {
+        "sku": "SW-03",
+        "name": "Smart watch",
+        "qty": 2,
+        "price": 129.0
+      }
+    ],
+    "total": 342.95,
+    "currency": "GBP",
+    "placed_at": "2026-11-16T00:00",
+    "shipped_at": "2026-11-18T00:00",
+    "delivered_at": "2026-11-21T00:00",
+    "carrier": "Royal Mail"
+  },
+  {
+    "order_id": "A1005",
+    "customer_id": "C109",
+    "status": "shipped",
+    "items": [
+      {
+        "sku": "SW-03",
+        "name": "Smart watch",
+        "qty": 2,
+        "price": 129.0
+      }
+    ],
+    "total": 258.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-08T09:00",
+    "shipped_at": "2026-11-10T09:00",
+    "delivered_at": null,
+    "carrier": "DHL"
+  },
+  {
+    "order_id": "A1006",
+    "customer_id": "C138",
+    "status": "shipped",
+    "items": [
+      {
+        "sku": "HP-200",
+        "name": "Wireless headphones",
+        "qty": 1,
+        "price": 59.99
+      },
+      {
+        "sku": "SW-03",
+        "name": "Smart watch",
+        "qty": 1,
+        "price": 129.0
+      }
+    ],
+    "total": 188.99,
+    "currency": "GBP",
+    "placed_at": "2026-11-15T21:00",
+    "shipped_at": "2026-11-17T21:00",
+    "delivered_at": null,
+    "carrier": "DHL"
+  },
+  {
+    "order_id": "A1007",
+    "customer_id": "C146",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "VC-15",
+        "name": "Cordless vacuum",
+        "qty": 1,
+        "price": 149.0
+      },
+      {
+        "sku": "KT-11",
+        "name": "Electric kettle",
+        "qty": 1,
+        "price": 34.5
+      }
+    ],
+    "total": 183.5,
+    "currency": "GBP",
+    "placed_at": "2026-11-21T14:00",
+    "shipped_at": "2026-11-22T14:00",
+    "delivered_at": "2026-11-23T14:00",
+    "carrier": "Evri"
+  },
+  {
+    "order_id": "A1008",
+    "customer_id": "C139",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "BL-12",
+        "name": "Blender",
+        "qty": 2,
+        "price": 39.95
+      },
+      {
+        "sku": "TB-90",
+        "name": "10-inch tablet",
+        "qty": 2,
+        "price": 189.0
+      },
+      {
+        "sku": "CH-04",
+        "name": "USB-C charger",
+        "qty": 1,
+        "price": 19.99
+      }
+    ],
+    "total": 477.89,
+    "currency": "GBP",
+    "placed_at": "2026-11-21T01:00",
+    "shipped_at": "2026-11-23T01:00",
+    "delivered_at": "2026-11-25T01:00",
+    "carrier": "Royal Mail"
+  },
+  {
+    "order_id": "A1009",
+    "customer_id": "C125",
+    "status": "shipped",
+    "items": [
+      {
+        "sku": "HP-200",
+        "name": "Wireless headphones",
+        "qty": 1,
+        "price": 59.99
+      },
+      {
+        "sku": "TB-90",
+        "name": "10-inch tablet",
+        "qty": 1,
+        "price": 189.0
+      }
+    ],
+    "total": 248.99,
+    "currency": "GBP",
+    "placed_at": "2026-11-11T22:00",
+    "shipped_at": "2026-11-13T22:00",
+    "delivered_at": null,
+    "carrier": "DHL"
+  },
+  {
+    "order_id": "A1010",
+    "customer_id": "C156",
+    "status": "shipped",
+    "items": [
+      {
+        "sku": "LM-07",
+        "name": "Desk lamp",
+        "qty": 2,
+        "price": 24.0
+      }
+    ],
+    "total": 48.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-18T12:00",
+    "shipped_at": "2026-11-20T12:00",
+    "delivered_at": null,
+    "carrier": "DPD"
+  },
+  {
+    "order_id": "A1011",
+    "customer_id": "C105",
+    "status": "refunded",
+    "items": [
+      {
+        "sku": "SW-03",
+        "name": "Smart watch",
+        "qty": 1,
+        "price": 129.0
+      },
+      {
+        "sku": "AF-22",
+        "name": "Air fryer",
+        "qty": 1,
+        "price": 79.0
+      }
+    ],
+    "total": 208.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-17T14:00",
+    "shipped_at": "2026-11-18T14:00",
+    "delivered_at": "2026-11-20T14:00",
+    "carrier": "DPD"
+  },
+  {
+    "order_id": "A1012",
+    "customer_id": "C131",
+    "status": "processing",
+    "items": [
+      {
+        "sku": "SP-31",
+        "name": "Bluetooth speaker",
+        "qty": 1,
+        "price": 45.0
+      }
+    ],
+    "total": 45.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-01T21:00",
+    "shipped_at": null,
+    "delivered_at": null,
+    "carrier": null
+  },
+  {
+    "order_id": "A1013",
+    "customer_id": "C139",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "LM-07",
+        "name": "Desk lamp",
+        "qty": 1,
+        "price": 24.0
+      },
+      {
+        "sku": "TB-90",
+        "name": "10-inch tablet",
+        "qty": 1,
+        "price": 189.0
+      }
+    ],
+    "total": 213.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-07T14:00",
+    "shipped_at": "2026-11-09T14:00",
+    "delivered_at": "2026-11-12T14:00",
+    "carrier": "Evri"
+  },
+  {
+    "order_id": "A1014",
+    "customer_id": "C125",
+    "status": "shipped",
+    "items": [
+      {
+        "sku": "SW-03",
+        "name": "Smart watch",
+        "qty": 1,
+        "price": 129.0
+      }
+    ],
+    "total": 129.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-20T20:00",
+    "shipped_at": "2026-11-22T20:00",
+    "delivered_at": null,
+    "carrier": "DHL"
+  },
+  {
+    "order_id": "A1015",
+    "customer_id": "C128",
+    "status": "refunded",
+    "items": [
+      {
+        "sku": "KT-11",
+        "name": "Electric kettle",
+        "qty": 2,
+        "price": 34.5
+      },
+      {
+        "sku": "AF-22",
+        "name": "Air fryer",
+        "qty": 1,
+        "price": 79.0
+      }
+    ],
+    "total": 148.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-09T12:00",
+    "shipped_at": "2026-11-10T12:00",
+    "delivered_at": "2026-11-12T12:00",
+    "carrier": "DPD"
+  },
+  {
+    "order_id": "A1016",
+    "customer_id": "C134",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "CH-04",
+        "name": "USB-C charger",
+        "qty": 1,
+        "price": 19.99
+      }
+    ],
+    "total": 19.99,
+    "currency": "GBP",
+    "placed_at": "2026-11-05T17:00",
+    "shipped_at": "2026-11-06T17:00",
+    "delivered_at": "2026-11-08T17:00",
+    "carrier": "Royal Mail"
+  },
+  {
+    "order_id": "A1017",
+    "customer_id": "C109",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "BL-12",
+        "name": "Blender",
+        "qty": 1,
+        "price": 39.95
+      }
+    ],
+    "total": 39.95,
+    "currency": "GBP",
+    "placed_at": "2026-11-04T09:00",
+    "shipped_at": "2026-11-05T09:00",
+    "delivered_at": "2026-11-09T09:00",
+    "carrier": "Evri"
+  },
+  {
+    "order_id": "A1018",
+    "customer_id": "C154",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "BL-12",
+        "name": "Blender",
+        "qty": 1,
+        "price": 39.95
+      }
+    ],
+    "total": 39.95,
+    "currency": "GBP",
+    "placed_at": "2026-11-21T14:00",
+    "shipped_at": "2026-11-22T14:00",
+    "delivered_at": "2026-11-23T14:00",
+    "carrier": "DHL"
+  },
+  {
+    "order_id": "A1019",
+    "customer_id": "C147",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "VC-15",
+        "name": "Cordless vacuum",
+        "qty": 2,
+        "price": 149.0
+      },
+      {
+        "sku": "TB-90",
+        "name": "10-inch tablet",
+        "qty": 1,
+        "price": 189.0
+      }
+    ],
+    "total": 487.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-07T12:00",
+    "shipped_at": "2026-11-08T12:00",
+    "delivered_at": "2026-11-11T12:00",
+    "carrier": "Evri"
+  },
+  {
+    "order_id": "A1020",
+    "customer_id": "C141",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "LM-07",
+        "name": "Desk lamp",
+        "qty": 1,
+        "price": 24.0
+      },
+      {
+        "sku": "SP-31",
+        "name": "Bluetooth speaker",
+        "qty": 1,
+        "price": 45.0
+      }
+    ],
+    "total": 69.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-07T15:00",
+    "shipped_at": "2026-11-08T15:00",
+    "delivered_at": "2026-11-11T15:00",
+    "carrier": "Royal Mail"
+  },
+  {
+    "order_id": "A1021",
+    "customer_id": "C139",
+    "status": "shipped",
+    "items": [
+      {
+        "sku": "TB-90",
+        "name": "10-inch tablet",
+        "qty": 1,
+        "price": 189.0
+      },
+      {
+        "sku": "LM-07",
+        "name": "Desk lamp",
+        "qty": 1,
+        "price": 24.0
+      },
+      {
+        "sku": "SP-31",
+        "name": "Bluetooth speaker",
+        "qty": 1,
+        "price": 45.0
+      }
+    ],
+    "total": 258.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-28T12:00",
+    "shipped_at": "2026-11-29T12:00",
+    "delivered_at": null,
+    "carrier": "DPD"
+  },
+  {
+    "order_id": "A1022",
+    "customer_id": "C146",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "AF-22",
+        "name": "Air fryer",
+        "qty": 1,
+        "price": 79.0
+      }
+    ],
+    "total": 79.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-09T21:00",
+    "shipped_at": "2026-11-11T21:00",
+    "delivered_at": "2026-11-14T21:00",
+    "carrier": "Royal Mail"
+  },
+  {
+    "order_id": "A1023",
+    "customer_id": "C144",
+    "status": "shipped",
+    "items": [
+      {
+        "sku": "TB-90",
+        "name": "10-inch tablet",
+        "qty": 2,
+        "price": 189.0
+      }
+    ],
+    "total": 378.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-12T10:00",
+    "shipped_at": "2026-11-13T10:00",
+    "delivered_at": null,
+    "carrier": "Evri"
+  },
+  {
+    "order_id": "A1024",
+    "customer_id": "C112",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "CH-04",
+        "name": "USB-C charger",
+        "qty": 1,
+        "price": 19.99
+      },
+      {
+        "sku": "KT-11",
+        "name": "Electric kettle",
+        "qty": 1,
+        "price": 34.5
+      }
+    ],
+    "total": 54.49,
+    "currency": "GBP",
+    "placed_at": "2026-11-05T17:00",
+    "shipped_at": "2026-11-06T17:00",
+    "delivered_at": "2026-11-10T17:00",
+    "carrier": "Evri"
+  },
+  {
+    "order_id": "A1025",
+    "customer_id": "C153",
+    "status": "refunded",
+    "items": [
+      {
+        "sku": "VC-15",
+        "name": "Cordless vacuum",
+        "qty": 1,
+        "price": 149.0
+      }
+    ],
+    "total": 149.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-21T19:00",
+    "shipped_at": "2026-11-23T19:00",
+    "delivered_at": "2026-11-24T19:00",
+    "carrier": "Royal Mail"
+  },
+  {
+    "order_id": "A1026",
+    "customer_id": "C105",
+    "status": "shipped",
+    "items": [
+      {
+        "sku": "SP-31",
+        "name": "Bluetooth speaker",
+        "qty": 2,
+        "price": 45.0
+      },
+      {
+        "sku": "LM-07",
+        "name": "Desk lamp",
+        "qty": 2,
+        "price": 24.0
+      }
+    ],
+    "total": 138.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-28T12:00",
+    "shipped_at": "2026-11-30T12:00",
+    "delivered_at": null,
+    "carrier": "DHL"
+  },
+  {
+    "order_id": "A1027",
+    "customer_id": "C101",
+    "status": "processing",
+    "items": [
+      {
+        "sku": "AF-22",
+        "name": "Air fryer",
+        "qty": 1,
+        "price": 79.0
+      },
+      {
+        "sku": "LM-07",
+        "name": "Desk lamp",
+        "qty": 1,
+        "price": 24.0
+      }
+    ],
+    "total": 103.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-06T19:00",
+    "shipped_at": null,
+    "delivered_at": null,
+    "carrier": null
+  },
+  {
+    "order_id": "A1028",
+    "customer_id": "C109",
+    "status": "processing",
+    "items": [
+      {
+        "sku": "BL-12",
+        "name": "Blender",
+        "qty": 2,
+        "price": 39.95
+      }
+    ],
+    "total": 79.9,
+    "currency": "GBP",
+    "placed_at": "2026-11-29T08:00",
+    "shipped_at": null,
+    "delivered_at": null,
+    "carrier": null
+  },
+  {
+    "order_id": "A1029",
+    "customer_id": "C100",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "BL-12",
+        "name": "Blender",
+        "qty": 2,
+        "price": 39.95
+      },
+      {
+        "sku": "CH-04",
+        "name": "USB-C charger",
+        "qty": 1,
+        "price": 19.99
+      }
+    ],
+    "total": 99.89,
+    "currency": "GBP",
+    "placed_at": "2026-11-24T18:00",
+    "shipped_at": "2026-11-25T18:00",
+    "delivered_at": "2026-11-26T18:00",
+    "carrier": "Royal Mail"
+  },
+  {
+    "order_id": "A1030",
+    "customer_id": "C113",
+    "status": "shipped",
+    "items": [
+      {
+        "sku": "LM-07",
+        "name": "Desk lamp",
+        "qty": 2,
+        "price": 24.0
+      },
+      {
+        "sku": "SP-31",
+        "name": "Bluetooth speaker",
+        "qty": 1,
+        "price": 45.0
+      }
+    ],
+    "total": 93.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-02T13:00",
+    "shipped_at": "2026-11-04T13:00",
+    "delivered_at": null,
+    "carrier": "Evri"
+  },
+  {
+    "order_id": "A1031",
+    "customer_id": "C157",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "SP-31",
+        "name": "Bluetooth speaker",
+        "qty": 1,
+        "price": 45.0
+      },
+      {
+        "sku": "TB-90",
+        "name": "10-inch tablet",
+        "qty": 2,
+        "price": 189.0
+      }
+    ],
+    "total": 423.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-06T23:00",
+    "shipped_at": "2026-11-07T23:00",
+    "delivered_at": "2026-11-10T23:00",
+    "carrier": "DHL"
+  },
+  {
+    "order_id": "A1032",
+    "customer_id": "C132",
+    "status": "cancelled",
+    "items": [
+      {
+        "sku": "BL-12",
+        "name": "Blender",
+        "qty": 2,
+        "price": 39.95
+      },
+      {
+        "sku": "SW-03",
+        "name": "Smart watch",
+        "qty": 1,
+        "price": 129.0
+      },
+      {
+        "sku": "SW-03",
+        "name": "Smart watch",
+        "qty": 1,
+        "price": 129.0
+      }
+    ],
+    "total": 337.9,
+    "currency": "GBP",
+    "placed_at": "2026-11-23T17:00",
+    "shipped_at": null,
+    "delivered_at": null,
+    "carrier": null
+  },
+  {
+    "order_id": "A1033",
+    "customer_id": "C111",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "VC-15",
+        "name": "Cordless vacuum",
+        "qty": 1,
+        "price": 149.0
+      }
+    ],
+    "total": 149.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-27T08:00",
+    "shipped_at": "2026-11-28T08:00",
+    "delivered_at": "2026-11-30T08:00",
+    "carrier": "DPD"
+  },
+  {
+    "order_id": "A1034",
+    "customer_id": "C150",
+    "status": "shipped",
+    "items": [
+      {
+        "sku": "BL-12",
+        "name": "Blender",
+        "qty": 1,
+        "price": 39.95
+      },
+      {
+        "sku": "SW-03",
+        "name": "Smart watch",
+        "qty": 1,
+        "price": 129.0
+      }
+    ],
+    "total": 168.95,
+    "currency": "GBP",
+    "placed_at": "2026-11-15T06:00",
+    "shipped_at": "2026-11-17T06:00",
+    "delivered_at": null,
+    "carrier": "Royal Mail"
+  },
+  {
+    "order_id": "A1035",
+    "customer_id": "C149",
+    "status": "cancelled",
+    "items": [
+      {
+        "sku": "HP-200",
+        "name": "Wireless headphones",
+        "qty": 1,
+        "price": 59.99
+      },
+      {
+        "sku": "SP-31",
+        "name": "Bluetooth speaker",
+        "qty": 1,
+        "price": 45.0
+      }
+    ],
+    "total": 104.99,
+    "currency": "GBP",
+    "placed_at": "2026-11-03T04:00",
+    "shipped_at": null,
+    "delivered_at": null,
+    "carrier": null
+  },
+  {
+    "order_id": "A1036",
+    "customer_id": "C101",
+    "status": "processing",
+    "items": [
+      {
+        "sku": "SW-03",
+        "name": "Smart watch",
+        "qty": 2,
+        "price": 129.0
+      }
+    ],
+    "total": 258.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-25T08:00",
+    "shipped_at": null,
+    "delivered_at": null,
+    "carrier": null
+  },
+  {
+    "order_id": "A1037",
+    "customer_id": "C132",
+    "status": "processing",
+    "items": [
+      {
+        "sku": "VC-15",
+        "name": "Cordless vacuum",
+        "qty": 1,
+        "price": 149.0
+      }
+    ],
+    "total": 149.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-27T12:00",
+    "shipped_at": null,
+    "delivered_at": null,
+    "carrier": null
+  },
+  {
+    "order_id": "A1038",
+    "customer_id": "C144",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "SW-03",
+        "name": "Smart watch",
+        "qty": 1,
+        "price": 129.0
+      },
+      {
+        "sku": "TB-90",
+        "name": "10-inch tablet",
+        "qty": 2,
+        "price": 189.0
+      }
+    ],
+    "total": 507.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-23T01:00",
+    "shipped_at": "2026-11-25T01:00",
+    "delivered_at": "2026-11-27T01:00",
+    "carrier": "Evri"
+  },
+  {
+    "order_id": "A1039",
+    "customer_id": "C128",
+    "status": "shipped",
+    "items": [
+      {
+        "sku": "SP-31",
+        "name": "Bluetooth speaker",
+        "qty": 2,
+        "price": 45.0
+      },
+      {
+        "sku": "LM-07",
+        "name": "Desk lamp",
+        "qty": 2,
+        "price": 24.0
+      }
+    ],
+    "total": 138.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-06T13:00",
+    "shipped_at": "2026-11-08T13:00",
+    "delivered_at": null,
+    "carrier": "Evri"
+  },
+  {
+    "order_id": "A1040",
+    "customer_id": "C150",
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "SP-31",
+        "name": "Bluetooth speaker",
+        "qty": 2,
+        "price": 45.0
+      }
+    ],
+    "total": 90.0,
+    "currency": "GBP",
+    "placed_at": "2026-11-04T11:00",
+    "shipped_at": "2026-11-05T11:00",
+    "delivered_at": "2026-11-08T11:00",
+    "carrier": "Royal Mail"
+  }
+]
