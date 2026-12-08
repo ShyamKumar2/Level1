@@ -9,9 +9,14 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "anthropic>=2.16.0",
+    "httpx>=0.29.0",
     "ipykernel>=7.4.0",
     "mypy>=2.4.1",
+    "nbclient>=0.11.0",
     "ollama>=0.6.4",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
     "python-dotenv>=1.2.4",
 ]
 
