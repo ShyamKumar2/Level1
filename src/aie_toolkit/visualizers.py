@@ -1,43 +1,32 @@
 """Interactive Python teaching diagrams for Jupyter and VS Code notebooks."""
-from collections.abc import Callable, Iterable, Iterator
 from html import escape
-from typing import Any
 
 __all__ = ["show_generator", "show_iterator", "show_map"]
 
-def _preview(value: object) -> str:
+def _preview(value):
     return escape(repr(value))
 
-def _show(
-    factory: Callable[[], Iterable[object]],
-    title: str,
-    source: str,
-    explain: Callable[[int, object], str],
-    *,
-    inputs: tuple[object, ...] = (),
-) -> None:
-    import ipywidgets as w  # type: ignore[import-untyped]
-    from IPython.display import display as display_widget
-
-    display: Callable[[object], None] = display_widget
+def _show(factory, title, source, explain, *, inputs=()):
+    import ipywidgets as w
+    from IPython.display import display
 
     panel = w.HTML()
     next_btn = w.Button(description="Next", icon="step-forward", button_style="primary")
     reset_btn = w.Button(description="Reset", icon="refresh")
-    stream: Iterator[object] | None = None
-    history: list[object] = []
+    stream = None
+    history = []
     state = "Ready"
     message = ""
     current = None
 
-    def box(label: str, content: str, active: bool = False) -> str:
+    def box(label, content, active=False):
         bg = "#e0f2fe" if active else "#f1f5f9"
         return (f'<div style="flex:1;min-width:110px;padding:14px;border:1px solid #94a3b8;'
                 f'border-radius:9px;background:{bg};color:#172554">'
                 f'<small>{escape(label)}</small><div style="font-size:18px;overflow-wrap:anywhere;'
                 f'font-family:monospace;margin-top:8px">{content}</div></div>')
 
-    def render() -> None:
+    def render():
         items = "".join(box(str(i), _preview(v), i == len(history)-1 and state == "Paused")
                         for i, v in enumerate(inputs))
         output = " ".join(f'<span style="display:inline-block;background:#dcfce7;color:#14532d;'
@@ -59,11 +48,10 @@ def _show(
         <p><b>Output history</b></p><div style="font-family:monospace">{output}</div>
         </div>"""
 
-    def reset(_: object = None) -> None:
+    def reset(_=None):
         nonlocal stream, state, message, current
         history.clear()
         current = None
-        stream = None
         try:
             stream = iter(factory())
             state, message = "Ready", "Click Next to request the first value."
@@ -73,10 +61,8 @@ def _show(
             next_btn.disabled = True
         render()
 
-    def advance(_: object) -> None:
+    def advance(_):
         nonlocal state, message, current
-        if stream is None or next_btn.disabled:
-            return
         try:
             current = next(stream)
             history.append(current)
@@ -95,138 +81,249 @@ def _show(
     reset()
     view = w.VBox([panel, w.HBox([next_btn, reset_btn])])
     display(view)
+    return None
 
 
-def show_generator(
-    factory: Callable[[], Iterable[object]] | None = None, *, source: str | None = None
-) -> None:
+def show_generator(factory=None, *, source=None):
     """Visualize a generator. Pass a zero-argument factory for custom examples."""
     if factory is None:
-        def default_generator() -> Iterator[int]:
+        def factory():
             for i in range(1, 4):
                 yield i
-        factory = default_generator
         source = source or "def generator_function():\n    for i in range(1, 4):\n        yield i\n\ngen = generator_function()\nnext(gen)"
-    _show(
-        factory, "Generator execution", source or "gen = factory()\nnext(gen)",
-        lambda i, v: f"yield returned {v!r}. The generator is suspended until the next call.",
-    )
+    return _show(factory, "Generator execution", source or "gen = factory()\nnext(gen)",
+                 lambda i, v: f"yield returned {v!r}. The generator is suspended until the next call.")
 
 
-def show_iterator(values: Iterable[object] = (10, 20, 30)) -> None:
+def show_iterator(values=(10, 20, 30)):
     """Visualize next() over a finite collection."""
     values = tuple(values)
-    _show(
-        lambda: iter(values), "Iterator execution",
-        f"numbers = {list(values)!r}\nit = iter(numbers)\nnext(it)",
-        lambda i, v: f"next(it) returned item at index {i}: {v!r}. The cursor has advanced.",
-        inputs=values,
-    )
+    return _show(lambda: iter(values), "Iterator execution",
+                 f"numbers = {list(values)!r}\nit = iter(numbers)\nnext(it)",
+                 lambda i, v: f"next(it) returned item at index {i}: {v!r}. The cursor has advanced.",
+                 inputs=values)
 
 
-def show_map(
-    values: Iterable[Any] = (1, 2, 3, 4, 5),
-    func: Callable[[Any], object] | None = None,
-    *,
-    expression: str | None = None,
-) -> None:
-    """Show actual lazy map execution, one next() call per click."""
-    import ipywidgets as w
-    from IPython.display import display as display_widget
-
-    display: Callable[[object], None] = display_widget
-
+def show_map(values=(1, 2, 3, 4), func=None, *, expression=None):
+    """Visualize lazy map() over a finite collection; provide your own callable."""
     values = tuple(values)
-    square = func is None
-    transform: Callable[[Any], object] = (lambda x: x ** 2) if func is None else func
-    expression = expression or ("lambda x: x ** 2" if square else "func")
-    name = "squares" if square else "results"
-    stream = map(transform, values)
-    history: list[object] = []
-    state = "Ready"
-    message = "Click Next. No values have been calculated yet."
+    if func is None:
+        func = lambda x: x ** 2
+        expression = expression or "lambda x: x ** 2"
+    return _show(lambda: map(func, values), "Lazy map execution",
+                 f"numbers = {list(values)!r}\nsquares = map({expression or 'func'}, numbers)\nnext(squares)",
+                 lambda i, v: f"Input {values[i]!r} → function → {v!r}. Only this item was evaluated.",
+                 inputs=values)
+
+__all__ += ["show_pydantic", "show_async"]
+
+def _teaching_panel(title, boxes):
+    parts = "".join(
+        f'<div style="flex:1;min-width:150px;border:1px solid #94a3b8;'
+        f'background:{"#dbeafe" if active else "#f1f5f9"};padding:12px;border-radius:8px">'
+        f'<b>{escape(label)}</b><pre style="white-space:pre-wrap;overflow-wrap:anywhere">{escape(str(value))}</pre></div>'
+        for label, value, active in boxes
+    )
+    return f'<div style="background:white;color:#172554;padding:16px;border:1px solid #94a3b8;border-radius:12px"><h2>{escape(title)}</h2><div style="display:flex;gap:8px;flex-wrap:wrap">{parts}</div></div>'
+
+def show_pydantic():
+    """Validate editable input using Pydantic v2, one step at a time."""
+    import ipywidgets as w
+    from IPython.display import display
+    from pydantic import BaseModel, ValidationError
+
+    class Student(BaseModel):
+        name: str
+        age: int
+
+    name = w.Text(value="Shyam", description="Name")
+    age = w.Text(value="25", description="Age")
+    strict = w.Checkbox(value=False, description="Strict mode")
     panel = w.HTML()
-    next_btn = w.Button(description="Next", icon="play", button_style="primary")
-    reset_btn = w.Button(description="Reset", icon="refresh")
-
-    def box(
-        label: str, content: str, bg: str = "#f8fafc",
-        color: str = "#172554", border: str = "#cbd5e1",
-    ) -> str:
-        return f'''<div style="flex:1;min-width:65px;text-align:center;padding:12px;
-            background:{bg};color:{color};border:1px solid {border};border-radius:9px">
-            <small>{escape(label)}</small><div style="font: bold 20px monospace;
-            margin-top:6px;overflow-wrap:anywhere">{content}</div></div>'''
-
-    def render() -> None:
-        n = len(history)
-        active = n-1 if state == "Paused" else -1
-        inputs = "".join(box(f"Index {i}", _preview(v),
-            "#dbeafe" if i == active else "#f8fafc",
-            "#1d4ed8" if i == active else "#172554",
-            "#3b82f6" if i == active else "#cbd5e1") for i, v in enumerate(values))
-        outputs = "".join(box(f"Index {i}", _preview(history[i]) if i < n else "—",
-            "#dcfce7" if i < n else "#f8fafc",
-            "#166534" if i < n else "#64748b") for i in range(len(values)))
-        if state == "Paused":
-            calculation = (f"{values[active]!r} ** 2 = {history[-1]!r}" if square
-                           else f"f({values[active]!r}) = {history[-1]!r}")
-        else:
-            calculation = {"Ready":"Waiting for next()", "Exhausted":"StopIteration",
-                           "Error":"Execution error"}[state]
-        code = escape(f"numbers = {list(values)!r}\n{name} = map({expression}, numbers)")
-        row = "display:flex;gap:8px;flex-wrap:wrap"
-        arrow = '<div style="text-align:center;color:#64748b;font-size:25px">↓</div>'
-        badge = {"Ready":"#e2e8f0","Paused":"#dcfce7","Exhausted":"#fee2e2","Error":"#fee2e2"}[state]
-        panel.value = f'''<div style="font-family:system-ui;background:white;color:#172554;
-            padding:20px;border:1px solid #cbd5e1;border-radius:14px;max-width:900px">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
-            <h2 style="margin:0">Lazy map() execution</h2>
-            <span style="background:{badge};padding:5px 12px;border-radius:20px">{state}</span></div>
-            <pre style="background:#172554;color:#dbeafe;padding:16px;border-radius:8px;white-space:pre-wrap">{code}
-<span style="color:#86efac">next({name})</span></pre>
-            <p><b>Input values</b></p><div style="{row}">{inputs or "Empty input"}</div>
-            {arrow}
-            <div style="text-align:center;background:#f8fafc;border:1px solid #cbd5e1;border-radius:9px;padding:16px">
-            <small>{'Lambda function' if expression.startswith('lambda') else 'Mapping function'}</small>
-            <p><code>{escape(expression)}</code></p>
-            <div style="font:bold 21px monospace;overflow-wrap:anywhere">{escape(calculation)}</div></div>
-            {arrow}
-            <p><b>Output history</b></p><div style="{row}">{outputs or "No output slots"}</div>
-            <div style="{row};margin-top:16px">{box("Values generated", f"{n} / {len(values)}")}
-            {box("Remaining values", str(len(values)-n))}</div>
-            <p style="background:#eff6ff;padding:12px;border-radius:8px">{escape(message)}</p>
-            </div>'''
-
-    def advance(_: object) -> None:
-        nonlocal state, message
-        if next_btn.disabled:
-            return
-        try:
-            result = next(stream)
-            history.append(result)
-            state = "Paused"
-            message = "Only this item was evaluated during this call to next()."
-        except StopIteration:
-            state = "Exhausted"
-            message = "The iterator is exhausted. Python raises StopIteration."
-            next_btn.disabled = True
-        except Exception as exc:
-            state = "Error"
-            message = f"{type(exc).__name__}: {exc}"
+    next_btn = w.Button(description="Next", button_style="primary")
+    reset_btn = w.Button(description="Reset")
+    stage = 0
+    data = {}
+    result = "Not validated"
+    def render():
+        panel.value = _teaching_panel("Pydantic validation", [
+            ("Input", repr(data if stage else {"name":name.value,"age":age.value}), stage == 1),
+            ("Schema", "class Student(BaseModel):\n    name: str\n    age: int", stage == 2),
+            ("Output", result, stage == 3)])
+    def advance(_):
+        nonlocal stage, data, result
+        stage += 1
+        if stage == 1:
+            data = {"name":name.value, "age":age.value}
+            name.disabled = age.disabled = strict.disabled = True
+        elif stage == 3:
+            try:
+                model = Student.model_validate(data, strict=strict.value)
+                result = repr(model.model_dump()) + "\nAge type: " + type(model.age).__name__
+            except ValidationError as exc:
+                result = str(exc)
             next_btn.disabled = True
         render()
-
-    def reset(_: object) -> None:
-        nonlocal stream, state, message
-        stream = map(transform, values)
-        history.clear()
-        state = "Ready"
-        message = "Click Next. No values have been calculated yet."
-        next_btn.disabled = False
+    def reset(_=None):
+        nonlocal stage, data, result
+        stage, data, result = 0, {}, "Not validated"
+        name.disabled = age.disabled = strict.disabled = next_btn.disabled = False
         render()
-
     next_btn.on_click(advance)
     reset_btn.on_click(reset)
-    render()
-    display(w.VBox([panel, w.HBox([next_btn, reset_btn])]))
+    for control in (name, age, strict):
+        control.observe(lambda change: render(), names="value")
+    reset()
+    display(w.VBox([name, age, strict, panel, w.HBox([next_btn, reset_btn])]))
+
+def show_async():
+    """Run real asyncio tasks and compare sequential and concurrent waiting."""
+    import asyncio
+    import time
+    import ipywidgets as w
+    from IPython.display import display
+
+    mode = w.ToggleButtons(options=["Sequential", "Concurrent"])
+    panel = w.HTML()
+    next_btn = w.Button(description="Next / Run", button_style="primary")
+    reset_btn = w.Button(description="Reset")
+    states = {}
+    events = []
+    elapsed = 0.0
+    running = False
+    def render():
+        panel.value = _teaching_panel("Async execution", [
+            (f"Task {key}", value, value == "Awaiting") for key,value in states.items()
+        ] + [("Event log", "\n".join(events) or "Click Next / Run", False),
+             ("Elapsed", f"{elapsed:.2f} seconds", False)])
+    def reset(_=None):
+        nonlocal elapsed
+        states.clear()
+        states.update({key:"Pending" for key in "ABC"})
+        events.clear()
+        elapsed = 0.0
+        next_btn.disabled = False
+        render()
+    async def run():
+        nonlocal elapsed, running
+        start = time.perf_counter()
+        async def task(key):
+            nonlocal elapsed
+            states[key] = "Awaiting"
+            events.append(f"{key} started")
+            render()
+            await asyncio.sleep(2)
+            states[key] = "Completed"
+            events.append(f"{key} completed")
+            elapsed = time.perf_counter() - start
+            render()
+        try:
+            if mode.value == "Concurrent":
+                await asyncio.gather(*(task(key) for key in "ABC"))
+            else:
+                for key in "ABC":
+                    await task(key)
+        finally:
+            running = False
+            mode.disabled = reset_btn.disabled = False
+            render()
+    def advance(_):
+        nonlocal running
+        if running:
+            return
+        running = True
+        next_btn.disabled = reset_btn.disabled = mode.disabled = True
+        asyncio.get_running_loop().create_task(run())
+    next_btn.on_click(advance)
+    reset_btn.on_click(reset)
+    mode.observe(lambda change: reset(), names="value")
+    reset()
+    display(w.VBox([mode, panel, w.HBox([next_btn, reset_btn])]))
+
+# NumPy classroom extension. Each step records a fresh snapshot, not a live reference.
+__all__.append("show_numpy")
+
+def numpy_steps(topic: str) -> list:
+    import numpy as np
+    x = np.arange(10, 61, 10).reshape(2, 3)
+    frames = []
+    def add(caption, source, operation, result):
+        def fmt(z):
+            return str(z) if isinstance(z, (tuple, str)) else np.array2string(np.asarray(z), precision=3)
+        frames.append([caption,fmt(source), operation, fmt(result)])
+    if topic == "shape":
+        for label, f in [("Count axes", "ndim"), ("Read the lengths", "shape"), ("Multiply the lengths", "size")]:
+            add(label,x,"x."+f,getattr(x,f))
+    elif topic == "column":
+        for label, expr, y in [("One item","x[1, 2]",x[1,2]),("One row","x[0, :]",x[0,:]),("Drop the selected axis","x[:, 1]",x[:,1]),("Keep both axes","x[:, 1:2]",x[:,1:2])]:
+            add(label,x,expr,str(y)+"\nshape "+str(y.shape))
+    elif topic == "view":
+        a = x[0]
+        b = a[1:]
+        c = b.copy()
+        add("Original buffer",a,"part = x[1:]",b)
+        add("Independent storage",b,"safe = part.copy()",c)
+        b[0]=99
+        add("Shared edit",b,"part[0] = 99","x = "+str(a))
+        c[1]=0
+        add("Private edit",b,"safe[1] = 0","safe = "+str(c)+"\nx = "+str(a))
+    elif topic == "flat":
+        for name,a in [("x",x),("x.T",x.T)]:
+            for method in ["flatten","ravel"]:
+                b=getattr(a,method)()
+                add("Check shared memory",a,name+"."+method+"()",str(b)+"\nShared: "+str(np.shares_memory(a,b)))
+    elif topic == "bias":
+        b=np.array([1,2,3])
+        for i,row in enumerate(x):
+            add("Apply the same bias to run "+str(i+1),row,"+ "+str(b),row+b)
+        add("Combine both rows",x,"x + bias",x+b)
+        add("Compare a column bias",x,"x + [[1], [2]]",x+[[1],[2]])
+    elif topic == "axes":
+        for k in (0,1):
+            for i,group in enumerate((x.T if k==0 else x)):
+                add(("Service " if k==0 else "Run ")+str(i+1),group,"sum / "+str(group.size),group.mean())
+            add("Remove axis "+str(k),x,"mean(axis="+str(k)+")",x.mean(axis=k))
+    elif topic == "dot":
+        u,v=np.array([3,4]),np.array([1,2])
+        add("Pair coordinates",u,"* "+str(v),u*v)
+        add("Sum the products",u*v,"sum()",(u*v).sum())
+        add("Verify with dot",u,"dot with "+str(v),np.dot(u,v))
+    elif topic == "matrix":
+        a,b=np.arange(1,5).reshape(2,2),np.arange(5,9).reshape(2,2)
+        add("Matching entries",a,"* "+str(b),a*b)
+        for i,j in np.ndindex(2,2):
+            add(f"Output [{i}, {j}]",a[i],"@ "+str(b[:,j]),a[i]@b[:,j])
+        add("All four scores",a,"@ "+str(b),a@b)
+    elif topic == "cosine":
+        q=np.array([3.,4.])
+        for label,v in [("Same direction",2*q),("Perpendicular",np.array([-4.,3.])),("Opposite",-q)]:
+            add(label,q,"compare "+str(v),round(float((q/np.linalg.norm(q))@(v/np.linalg.norm(v))),3))
+    else:
+        raise ValueError("Choose shape, column, view, flat, bias, axes, dot, matrix or cosine")
+    return frames
+
+def show_numpy(topic: str = "shape") -> None:
+    import ipywidgets as w
+    from IPython.display import display
+    steps = numpy_steps(topic)
+    panel = w.HTML()
+    prev, nxt, reset = [w.Button(description=t,layout=w.Layout(width="95px")) for t in ("Previous","Next","Reset")]
+    nxt.button_style="primary"
+    pos = 0
+    def move(i):
+        nonlocal pos
+        pos = max(0,min(i,len(steps)-1))
+        prev.disabled=pos==0
+        nxt.disabled=pos==len(steps)-1
+        title,*vals=steps[pos]
+        body=""
+        for j,(name,val) in enumerate(zip(("Input","Operation","Output"),vals)):
+            changed=pos==0 or steps[pos-1][j+1]!=val
+            bg="#b7f5df" if changed else "#edf2f8"
+            body+=f'<div style="background:{bg};flex:1;min-width:150px;padding:12px;border-radius:10px">{name}<div style="white-space:pre-wrap;font:16px monospace;margin-top:10px">{escape(val)}</div></div>'
+        panel.value=f'<div style="background:white;padding:14px;color:#112844"><b>{pos+1} / {len(steps)} · {escape(title)}</b><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px">{body}</div></div>'
+    prev.on_click(lambda _:move(pos-1))
+    nxt.on_click(lambda _:move(pos+1))
+    reset.on_click(lambda _:move(0))
+    move(0)
+    display(w.VBox([panel,w.HBox([prev,nxt,reset])]))
