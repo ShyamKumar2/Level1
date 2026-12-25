@@ -1,0 +1,8 @@
+{"id": "R00001", "ts": "2026-11-23T00:03:31", "user": {"id": "U030"}, "model": "hosted-mini", "usage": {"input_tokens": 285, "output_tokens": 686}, "status": "ok"}
+{"id": "R00002", "ts": "2026-11-23T00:06:39", "user": {"id": "U002"}, "model": "hosted-mini", "usage": {"input_tokens": 3570, "output_tokens": 263}, "status": "ok"}
+{"id": "R00003", "ts": "2026-11-23T01:37:21", "user": {"id": "U004"}, "model": "embeddinggemma", "usage": {"input_tokens": 33, "output_tokens": 0}, "status": "ok"}
+{"id": "R00004", "ts": "2026-11-23T02:16:44", "user": {"id": "U023"}, "model": "hosted-pro", "usage": {"input_tokens": 936, "output_tokens": 218}, "status": "ok"}
+{"id": "R00005", "ts": "2026-11-23T02:17:19", "user": {"id": "U017"}, "model": "hosted-mini", "usage": {"input_tokens": 894, "output_tokens": 162}, "status": "ok"}
+{"id": "R00006", "ts": "2026-11-23T03:13:52", "user": {"id": "U032"}, "model": "hosted-mini", "usage": {"input_tokens": 1337, "output_tokens": 700}, "status": "ok"}
+{"id": "R00007", "ts": "2026-11-23T03:24:14", "user": {"id": "U014"}, "model": "hosted-mini", "usage": {"input_tokens": 97, "output_tokens": 23}, "status": "ok"}
+{"id": "R00008", "ts": "2026-11-23T03:56:11", "user": {"id": "U005"}, "model": "hosted-pro", "usage": {"input_tokens": 1446, "output_tokens": 352}, "status": "ok"}

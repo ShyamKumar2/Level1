@@ -1,0 +1,6 @@
+model,provider,kind,task,price_in_per_1m,price_out_per_1m
+gemma4:e2b,Ollama (local),local,chat,0.0,0.0
+embeddinggemma,Ollama (local),local,embed,0.0,0.0
+hosted-mini,Cloud API,hosted,chat,0.15,0.6
+hosted-pro,Cloud API,hosted,chat,2.5,10.0
+hosted-embed,Cloud API,hosted,embed,0.02,0.0
