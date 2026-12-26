@@ -1,0 +1,71 @@
+,request_id,timestamp,user_id,feature,model,input_tokens,output_tokens,latency_ms,status,cached,prompt_preview
+14,R00015,2026-11-23 06:20:58,U999,chat,hosted-mini,491,0,167.0,error,False,Give me three subject lines for the November newsletter
+82,R00083,2026-11-23 10:09:20,U002,classify,gemma4:e2b,149,0,398.0,error,False,Label the sentiment of this review
+99,R00100,2026-11-23 10:51:09,U017,search,embeddinggemma,52,0,221.0,error,False,VPN setup guide
+108,R00109,2026-11-23 11:32:26,U040,summarise,gemma4:e2b,2295,0,105.0,error,False,Summarise this 12-page vendor contract
+120,R00121,2026-11-23 11:58:47,U038,chat,hosted-mini,421,0,381.0,error,False,Give me three subject lines for the November newsletter
+133,R00134,2026-11-23 12:28:36,U036,summarise,hosted-mini,1172,0,163.0,error,False,Summarise this 12-page vendor contract
+161,R00162,2026-11-23 14:02:10,U024,code_review,hosted-pro,1667,0,258.0,error,False,Explain what this SQL query does
+192,R00193,2026-11-23 15:17:34,U016,classify,hosted-mini,160,0,215.0,error,False,Is this email spam or not?
+217,R00218,2026-11-23 16:44:21,U017,search,embeddinggemma,86,0,287.0,error,False,invoice copy
+255,R00256,2026-11-23 23:38:49,U014,chat,gemma4:e2b,623,0,160.0,error,False,Give me three subject lines for the November newsletter
+314,R00315,2026-11-24 09:02:54,U021,summarise,gemma4:e2b,796,0,283.0,error,False,Give me the key points of the Q3 board deck
+318,R00319,2026-11-24 09:13:23,U038,chat,gemma4:e2b,186,0,266.0,error,False,What is the difference between RAG and fine-tuning?
+326,R00327,2026-11-24 09:29:49,U022,code_review,hosted-pro,4383,0,179.0,error,False,Suggest tests for this function
+332,R00333,2026-11-24 09:35:01,U002,search,embeddinggemma,42,0,332.0,error,False,refund policy
+359,R00360,2026-11-24 10:31:24,U038,chat,hosted-mini,526,0,307.0,error,False,Explain our refund policy in two sentences
+394,R00395,2026-11-24 11:51:15,U017,summarise,hosted-mini,2846,0,119.0,error,False,Give me the key points of the Q3 board deck
+405,R00406,2026-11-24 12:03:38,U026,classify,gemma4:e2b,361,0,300.0,error,False,Is this email spam or not?
+433,R00434,2026-11-24 13:16:21,U003,code_review,hosted-pro,3351,0,214.0,error,False,Suggest tests for this function
+470,R00471,2026-11-24 14:47:01,U034,summarise,gemma4:e2b,1261,0,230.0,error,False,Summarise these 40 support tickets
+471,R00472,2026-11-24 14:47:53,U017,chat,gemma4:e2b,532,0,170.0,error,False,Explain our refund policy in two sentences
+472,R00473,2026-11-24 14:50:24,U013,search,embeddinggemma,26,0,324.0,error,False,VPN setup guide
+480,R00481,2026-11-24 15:30:40,U005,summarise,gemma4:e2b,2441,0,251.0,error,False,Summarise the customer call transcript
+490,R00491,2026-11-24 15:59:03,U006,summarise,gemma4:e2b,2939,0,85.0,error,False,Give me the key points of the Q3 board deck
+500,R00501,2026-11-24 16:32:49,U008,search,hosted-embed,21,0,237.0,error,False,invoice copy
+526,R00527,2026-11-24 19:31:32,U021,search,embeddinggemma,57,0,148.0,error,False,reset password
+545,R00546,2026-11-25 00:18:40,U027,chat,hosted-mini,731,0,318.0,error,True,How do I write a polite reply to an angry customer?
+552,R00553,2026-11-25 05:08:47,U033,classify,gemma4:e2b,207,0,393.0,error,False,Is this email spam or not?
+559,R00560,2026-11-25 06:03:10,U031,classify,gemma4:e2b,251,0,100.0,error,False,Route this ticket to the right team
+567,R00568,2026-11-25 07:02:49,U025,classify,gemma4:e2b,216,0,135.0,error,False,Classify this ticket: my parcel never arrived
+576,R00577,2026-11-25 08:05:32,U002,summarise,gemma4:e2b,1449,0,108.0,error,False,Give me the key points of the Q3 board deck
+584,R00585,2026-11-25 08:22:35,U020,search,embeddinggemma,61,0,97.0,error,False,VPN setup guide
+585,R00586,2026-11-25 08:22:45,U002,summarise,hosted-mini,1607,0,145.0,error,False,Summarise these 40 support tickets
+586,R00587,2026-11-25 08:26:45,U022,classify,gemma4:e2b,119,0,,error,False,Label the sentiment of this review
+590,R00591,2026-11-25 08:33:25,U010,summarise,gemma4:e2b,2404,0,164.0,error,False,Summarise the customer call transcript
+605,R00606,2026-11-25 09:11:49,U012,chat,hosted-mini,365,0,288.0,error,True,Translate this paragraph into German
+627,R00628,2026-11-25 10:18:46,U016,chat,gemma4:e2b,513,0,223.0,error,False,Give me three subject lines for the November newsletter
+641,R00642,2026-11-25 10:39:17,U032,chat,hosted-mini,430,0,110.0,error,False,Draft a follow-up email after the demo call
+695,R00696,2026-11-25 12:55:45,U028,summarise,gemma4:e2b,1540,0,384.0,error,False,Give me the key points of the Q3 board deck
+770,R00771,2026-11-25 16:29:58,U026,chat,gemma4:e2b,468,0,332.0,error,False,How do I write a polite reply to an angry customer?
+773,R00774,2026-11-25 16:44:37,U015,chat,hosted-pro,694,0,213.0,error,False,How do I write a polite reply to an angry customer?
+775,R00776,2026-11-25 16:54:13,U014,chat,hosted-mini,349,0,172.0,error,False,Explain our refund policy in two sentences
+779,R00780,2026-11-25 17:20:00,U038,search,embeddinggemma,67,0,271.0,error,False,reset password
+800,R00801,2026-11-25 18:49:00,U022,summarise,hosted-mini,2075,0,100.0,error,False,Summarise this 12-page vendor contract
+813,R00814,2026-11-25 21:46:40,U026,search,hosted-embed,52,0,169.0,error,False,shipping times to Germany
+827,R00828,2026-11-26 00:58:37,U027,classify,gemma4:e2b,533,0,330.0,error,False,Route this ticket to the right team
+835,R00836,2026-11-26 04:46:49,U026,search,hosted-embed,33,0,144.0,error,False,refund policy
+899,R00900,2026-11-26 09:24:53,U009,chat,hosted-mini,309,0,180.0,error,False,Explain our refund policy in two sentences
+905,R00906,2026-11-26 09:36:48,U007,summarise,gemma4:e2b,3515,0,137.0,error,False,Give me the key points of the Q3 board deck
+976,R00977,2026-11-26 13:05:32,U029,classify,gemma4:e2b,329,0,325.0,error,False,Label the sentiment of this review
+999,R01000,2026-11-26 14:04:15,U018,classify,gemma4:e2b,447,0,323.0,error,False,Label the sentiment of this review
+1055,R01056,2026-11-26 16:04:49,U018,search,embeddinggemma,44,0,175.0,error,False,reset password
+1086,R01087,2026-11-26 19:20:59,U034,chat,hosted-pro,481,0,154.0,error,False,Translate this paragraph into German
+1104,R01105,2026-11-26 23:58:08,U010,chat,gemma4:e2b,238,0,343.0,error,False,Translate this paragraph into German
+1143,R01144,2026-11-27 08:42:18,U028,chat,hosted-mini,627,0,110.0,error,False,How do I write a polite reply to an angry customer?
+1152,R01153,2026-11-27 09:11:07,U004,classify,gemma4:e2b,163,0,211.0,error,False,Route this ticket to the right team
+1174,R01175,2026-11-27 09:47:40,U005,search,embeddinggemma,47,0,228.0,error,False,data retention policy
+1200,R01201,2026-11-27 11:08:52,U027,summarise,gemma4:e2b,1268,0,321.0,error,False,Summarise yesterday's incident report
+1216,R01217,2026-11-27 12:03:15,U035,chat,hosted-mini,503,0,255.0,error,False,How do I write a polite reply to an angry customer?
+1226,R01227,2026-11-27 12:42:24,U036,classify,gemma4:e2b,230,0,140.0,error,False,Classify this ticket: I was charged twice
+1239,R01240,2026-11-27 13:24:03,U032,chat,hosted-pro,722,0,240.0,error,True,Draft a follow-up email after the demo call
+1326,R01327,2026-11-27 16:52:15,U999,search,embeddinggemma,42,0,362.0,error,False,data retention policy
+1338,R01339,2026-11-27 17:49:02,U033,classify,gemma4:e2b,171,0,331.0,error,False,Route this ticket to the right team
+1357,R01358,2026-11-27 21:17:21,U017,chat,gemma4:e2b,344,0,105.0,error,False,Give me three subject lines for the November newsletter
+1367,R01368,2026-11-28 08:12:31,U036,chat,gemma4:e2b,602,0,164.0,error,False,What is the difference between RAG and fine-tuning?
+1385,R01386,2026-11-28 10:20:36,U040,classify,gemma4:e2b,339,0,201.0,error,False,Route this ticket to the right team
+1399,R01400,2026-11-28 13:46:53,U032,chat,hosted-mini,1083,0,213.0,error,False,Give me three subject lines for the November newsletter
+1433,R01434,2026-11-29 08:25:34,U012,chat,gemma4:e2b,451,0,193.0,error,False,How do I write a polite reply to an angry customer?
+1435,R01436,2026-11-29 08:48:11,U025,classify,gemma4:e2b,164,0,337.0,error,False,Route this ticket to the right team
+1458,R01459,2026-11-29 11:48:28,U028,summarise,gemma4:e2b,2007,0,386.0,error,False,Summarise the customer call transcript
+1459,R01460,2026-11-29 11:57:32,U035,search,embeddinggemma,35,0,250.0,error,False,invoice copy
