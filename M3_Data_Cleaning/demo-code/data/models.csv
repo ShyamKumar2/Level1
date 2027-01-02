@@ -1,0 +1,4 @@
+model,kind,price_in_per_1m,price_out_per_1m
+gemma4:e2b,local,0.0,0.0
+hosted-mini,hosted,0.15,0.6
+hosted-pro,hosted,2.5,10.0

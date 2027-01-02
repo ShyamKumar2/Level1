@@ -1,0 +1,6 @@
+request_id,model,input_tokens,note
+R1,gemma4:e2b,512,fine
+R2,hosted-mini,2048,has, an extra comma
+R3,hosted-pro,900,fine
+R4,gemma4:e2b,128,"quoted, so this comma is fine"
+R5,hosted-mini,77,fine,and,more

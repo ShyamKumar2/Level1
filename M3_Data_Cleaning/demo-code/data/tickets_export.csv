@@ -1,0 +1,753 @@
+ticket_id,created_at,channel,customer_email,country,category,priority,order_value,first_response_mins,csat,resolved,subject,body
+T5274,2026-11-03 23:18,email ,amy.12@example.com,UK,Delivery,low,£3.96,12,4,no,Tracking link broken,  The  tracking  link for order LH-25585 shows an error page.   
+T5147,2026-11-13 16:06,chat,chloe.71@example.com,United Kingdom,Login,high,£16.70,57,5,0,Cannot log in,"I cannot log in to my account, the password reset email never arrives."
+T5073,05/11/2026 21:01,Web form,nina.17@example.com,United Kingdom,Refunds,low,£13.33,153,4,N,Cancel my order,"Please cancel order LH-48925, I ordered it by mistake.
+
+Thanks,
+Nina"
+T5133,2026-11-16 04:41,EMAIL,raj.70@example.com,UK,delivery,normal,,95,,1,Tracking link broken,  <p>The  tracking  link for order LH-21776 shows an error page.</p>   
+T5284,02/11/2026 19:54,Email,grace.43@example.com,FR,Product issue,,46.03,80,4,Yes,Missing parts,  The  shelf  from order LH-16139 arrived with missing screws.   
+T5140,Nov 04 2026 17:06,EMAIL,dev.52@example.com,Germany,Refunds,low,33.79,24,,Y,How do I return this?,"I want to send back order LH-33191, it is the wrong size.
+
+Thanks,
+Dev"
+T5034,2026-11-03 21:19,Live Chat,amy.86@example.com,U.K.,,normal,27.64,70,4,Yes,Headphones not pairing,"  The  headphones  from order LH-24631 will not pair with my phone.   
+
+Thanks,
+Amy"
+T5155,2026-11-03 09:31,email ,omar.13@example.com,UK,,high,£6.01,33,,Y,Kettle stopped working,The kettle from order LH-32310 stopped working after one week.
+T5167,08/11/2026 08:29,EMAIL,amy.77@example.com,uk ,shipping ,Normal,£20.88,61,0,FALSE,Delivery to wrong address,"The courier says order LH-12229 was delivered but nothing came to my address.
+
+--
+Amy | Tel: 07700 900265"
+T5054,Nov 02 2026 22:45,email ,dev.68@example.com,DE,shipping,High,23.36,82 min,N/A,Yes,Where is my parcel?,My order LH-24605 still has not arrived and the tracking has not changed for five days.
+T5100,2026-11-09 04:58,E-mail,omar.37@example.com,gb,Billing,,£58,119,5,FALSE,Charged twice,I was charged twice for order LH-40010. Please fix this urgently.
+T5259,2026-11-15 16:32,Phone,tom.17@example.com,uk ,delivery,normal,33.71,106,3,yes,Where is my parcel?,"My order LH-26482 still has not arrived and the tracking has not changed for five days.
+
+--
+Tom | Tel: 07700 900712"
+T5232,Nov 06 2026 20:18,web form,grace.53@example.com,gb,product issue,low,31.94,11,1,Y,Headphones not pairing,"The headphones from order LH-33312 will not pair with my phone.
+
+Sent from my iPhone"
+T5175,16/11/2026 07:40,email ,liam.55@example.com,DE,Shipping,high,24.99,56,N/A,yes,Tracking link broken,"The tracking link for order LH-20789 shows an error page.
+
+Sent from my iPhone"
+T5228,2026-11-12 04:19,Live Chat,kemi.30@example.com,U.K.,shipping ,P1,£49.23,61,0,Y,Tracking link broken,The tracking link for order LH-15065 shows an error page.
+T5039,Nov 08 2026 21:51,WEB,grace.50@example.com,gb,Product issue,normal,96.67,101,,FALSE,Headphones not pairing,"<p>The headphones from order LH-29093 will not pair with my phone.</p>
+
+--
+Grace | Tel: 07700 900817"
+T5020,Nov 13 2026 13:07,WEB,nina.56@example.com,UK,,low,£34.63,70,,yes,Headphones not pairing,"<p>The headphones from order LH-15150 will not pair with my phone.</p>
+
+Thanks,
+Nina"
+T5090,2026-11-05 22:39,Phone,chloe.56@example.com,uk ,,high,£20.05,35,3,N,VAT invoice needed,"Can you send me a VAT invoice for order LH-93399?
+
+Thanks,
+Chloe"
+T5134,2026-11-09 22:25,email,TOM.83@EXAMPLE.COM,UK,billing,P1,23.82,78,N/A,no,Charged twice,"I was charged twice for order LH-33143. Please fix this urgently.
+
+Thanks,
+Tom"
+T5002,13/11/2026 05:32,Chat,nina.52@example.com,gb,Product issue,P1,51.66,54,3,yes,Kettle stopped working,<p>The kettle from order LH-90380 stopped working after one week.</p>
+T5178,Nov 04 2026 22:22,Chat,tom.21@example.com,U.K.,delivery,low,£8.18,76,N/A,FALSE,Delivery to wrong address,"<p>The courier says order LH-16573 was delivered but nothing came to my address.</p>
+
+Thanks,
+Tom"
+T5097,2026-11-14 20:53,Web form,JON.78@EXAMPLE.COM,ireland,login issue,normal,£19.23,206,0,yes,Delete my account,Please delete my account and my personal data.
+T5257,2026-11-14 00:09,Web form,ben.21@example.com,UK,Product issue,normal,27.80,118,5,no,Headphones not pairing,"<p>The headphones from order LH-13978 will not pair with my phone.</p>
+
+Sent from my iPhone"
+T5121,2026-11-05 12:07,Chat,liam.44@example.com,ireland,refund,Normal,21.17,205,5,Yes,How do I return this?,"I want to send back order LH-37835, it is the wrong size.
+
+Thanks,
+Liam"
+T5047,Nov 12 2026 11:38,email,kemi.93@example.com,UK,login issue,normal,26.27,76,0,no,Change my email address,  How  do  I change the email address on my account?   
+T5258,13/11/2026 12:57,Chat,zoe.12@example.com,gb,Delivery,,£52.93,-1,5,no,Tracking link broken,"The tracking link for order LH-89992 shows an error page.
+
+--
+Zoe | Tel: 07700 900700"
+T5302,2026-11-11 14:55,Web form,ella.36@example.com,U.K.,,normal,22.72,132 min,N/A,1,Delivery to wrong address,The courier says order LH-89635 was delivered but nothing came to my address.
+T5123,Nov 09 2026 12:07,EMAIL,kemi.15@example.com,UK,shipping ,P1,11.67,-1,3,1,Delivery to wrong address,The courier says order LH-60083 was delivered but nothing came to my address.
+T5252,2026-11-10 12:25,Chat,farid.59@example.com,United Kingdom,,,54.00,198,N/A,FALSE,How do I return this?,"  I  want  to send back order LH-81201, it is the wrong size.   
+
+Sent from my iPhone"
+T5193,10/11/2026 13:24,E-mail,farid.15@example.com,uk ,Product issue,normal,£36,101,,yes,Kettle stopped working,"<p>The kettle from order LH-90703 stopped working after one week.</p>
+
+Sent from my iPhone"
+T5300,Nov 13 2026 09:26,Chat,omar.53@example.com,U.K.,shipping ,low,£343.80,85,4,FALSE,Tracking link broken,"The tracking link for order LH-74712 shows an error page.
+
+Sent from my iPhone"
+T5276,2026-11-15 21:55,Live Chat,ella.49@example.com,U.K.,Refunds,normal,32.17,87,,yes,Refund not received,  <p>I  returned  order LH-55785 two weeks ago &amp; I am still waiting for my refund.</p>   
+T5251,Nov 04 2026 09:44,live chat,ben.28@example.com,FR,shipping ,normal,n/a,41,0,Y,Delivery to wrong address,"The courier says order LH-89130 was delivered but nothing came to my address.
+
+Sent from my iPhone"
+T5075,Nov 07 2026 23:05,web,kemi.14@example.com,gb,,high,58.09,-,N/A,Yes,Where is my parcel?,"My order LH-94940 still has not arrived and the tracking has not changed for five days.
+
+--
+Kemi | Tel: 07700 900570"
+T5089,11/11/2026 14:39,email ,dev.94@example.com,Ireland,BILLING,low,90.31,48000,2,Yes,VAT invoice needed,"Can you send me a VAT invoice for order LH-55158?
+
+Thanks,
+Dev"
+T5038,12/11/2026 20:33,live chat,hari.42@example.com,uk ,BILLING,low,13.53,89,4,yes,VAT invoice needed,"Can you send me a VAT invoice for order LH-57272?
+
+Thanks,
+Hari"
+T5049,2026-11-09 04:34,E-mail,omar.50@example.com,U.K.,refund,,56.49,104,0,TRUE,Cancel my order,"<p>Please cancel order LH-59008, I ordered it by mistake.</p>
+
+Sent from my iPhone"
+T5181,2026-11-04 14:17,email ,isla.27@example.com,gb,Refunds,,28.42,121,5,Yes,Cancel my order,"Please cancel order LH-23721, I ordered it by mistake.
+
+Sent from my iPhone"
+T5078,2026-11-12 07:12,chat,tom.87@example.com,gb,Delivery,normal,£23.79,68,0,Yes,Delivery to wrong address,"The courier says order LH-29813 was delivered but nothing came to my address.
+
+Sent from my iPhone"
+T5158,2026-11-07 19:43,EMAIL,grace.49@example.com,UK,login issue,high,33.37,-1,0,Yes,Delete my account,"Please delete my account and my personal data.
+
+Sent from my iPhone"
+T5026,10/11/2026 02:52,Live Chat,maya.44@example.com,Ireland,product_issue,high,16.33,121,0,FALSE,Headphones not pairing,The headphones from order LH-86870 will not pair with my phone.
+T5172,Nov 13 2026 12:11,EMAIL,farid.42@example.com,uk ,Payment,high,60.70,91,,No,VAT invoice needed,  Can  you  send me a VAT invoice for order LH-94210?   
+T5095,2026-11-02 21:05,email,omar.40@example.com,UK,product_issue,Normal,38.21,50,0,0,Kettle stopped working,<p>The kettle from order LH-40838 stopped working after one week.</p>
+T5264,Nov 10 2026 02:17,chat,isla.35@example.com,UK,billing,normal,9.31,164,3,no,VAT invoice needed,  <p>Can  you  send me a VAT invoice for order LH-56234?</p>   
+T5027,2026-11-11 03:57,EMAIL,maya.97@example.com,gb,refund,high,21.71,87,5,no,Cancel my order,"Please cancel order LH-92559, I ordered it by mistake."
+T5011,2026-11-09 07:43,Live Chat,tom.11@example.com,uk ,Delivery,High,39.35,337 min,N/A,No,Tracking link broken,<p>The tracking link for order LH-96424 shows an error page.</p>
+T5229,Nov 07 2026 05:35,email ,chloe.77@example.com,gb,returns,normal,unknown,44,,TRUE,How do I return this?,"I want to send back order LH-23455, it is the wrong size."
+T5006,Nov 06 2026 14:48,EMAIL,omar.53@example.com,france,refund,low,23.96,77,4,yes,Cancel my order,"  Please  cancel  order LH-28212, I ordered it by mistake.   
+
+Sent from my iPhone"
+T5106,04/11/2026 17:13,chat,grace.58@example.com,United Kingdom,billing,Normal,£77,40,5,Yes,VAT invoice needed,Can you send me a VAT invoice for order LH-16222?
+T5035,2026-11-15 09:27,EMAIL,amy.78@example.com,UK,product issue,normal,81.56,30,,yes,Headphones not pairing,"The headphones from order LH-18083 will not pair with my phone.
+
+Sent from my iPhone"
+T5152,2026-11-07 13:03,web form,chloe.60@example.com,United Kingdom,Payment,low,52.13,,N/A,Yes,Discount code did not work,My discount code was not applied to order LH-45830.
+T5295,2026-11-04 06:39,Web form,dev.12@example.com,United Kingdom,shipping ,low,169.26,166 min,4,1,Tracking link broken,"The tracking link for order LH-82264 shows an error page.
+
+Thanks,
+Dev"
+T5087,2026-11-10 04:00,chat,jon.86@example.com,UK,product_issue,normal,65.36,52,0,no,Kettle stopped working,"The kettle from order LH-88410 stopped working after one week.
+
+Sent from my iPhone"
+T5094,2026-11-06 22:36,phone,hari.68@example.com,U.K.,product_issue,normal,26.64,127,0,Yes,Headphones not pairing,"The headphones from order LH-87639 will not pair with my phone.
+
+Sent from my iPhone"
+T5201,2026-11-11 20:34,chat,GRACE.11@EXAMPLE.COM,gb,Payment,low,71.89,52,2,no,VAT invoice needed,"<p>Can you send me a VAT invoice for order LH-31204?</p>
+
+--
+Grace | Tel: 07700 900991"
+T5107,Nov 03 2026 17:00,Chat,jon.50@example.com,UK,Delivery,normal,50.60,61,3,Y,Tracking link broken,The tracking link for order LH-36149 shows an error page.
+T5183,2026-11-09 04:56,web form,kemi.88@example.com,FR,Billing,normal,25.43,38,4,yes,Discount code did not work,My discount code was not applied to order LH-26126.
+T5254,2026-11-11 16:40,Chat,isla.48@example.com,uk ,shipping,normal,41.97,101,4,yes,Tracking link broken,<p>The tracking link for order LH-20189 shows an error page.</p>
+T5171,2026-11-15 07:17,Chat,CHLOE.55@EXAMPLE.COM,gb,Product issue,normal,£30.40,116,0,TRUE,Missing parts,<p>The shelf from order LH-57492 arrived with missing screws.</p>
+T5101,2026-11-11 11:39,Chat,chloe.42@example.com,U.K.,shipping,,£9,69,3,yes,Delivery to wrong address,The courier says order LH-13487 was delivered but nothing came to my address.
+T5208,2026-11-06 14:01,Chat,isla.87@example.com,U.K.,product_issue,normal,31.96,40,,no,Headphones not pairing,"<p>The headphones from order LH-87771 will not pair with my phone.</p>
+
+--
+Isla | Tel: 07700 900908"
+T5012,2026-11-03 23:56,email,isla.83@example.com,United Kingdom,Payment,low,£11.32,-1,4,yes,Discount code did not work,  My  discount  code was not applied to order LH-36086.   
+T5104,2026-11-02 21:16,Email,nina.63@example.com,UK,returns,Normal,15.97,122,4,TRUE,How do I return this?,"I want to send back order LH-36920, it is the wrong size.
+
+Thanks,
+Nina"
+T5200,07/11/2026 12:59,Live Chat,chloe.43@example.com,france,Faulty product,normal,£58.08,,,TRUE,Missing parts,The shelf from order LH-84821 arrived with missing screws.
+T5212,2026-11-16 01:21,Email,zoe.85@example.com,UK,account,High,£72.15,90,0,Yes,Change my email address,How do I change the email address on my account?
+T5243,Nov 07 2026 18:15,Chat,isla.59@example.com,UK,product issue,normal,£73.55,45,4,yes,Headphones not pairing,"The headphones from order LH-60568 will not pair with my phone.
+
+--
+Isla | Tel: 07700 900208"
+T5294,2026-11-13 02:12,Email,omar.85@example.com,UK,product_issue,High,25.52,43,,Yes,Headphones not pairing,"<p>The headphones from order LH-37619 will not pair with my phone.</p>
+
+Sent from my iPhone"
+T5085,2026-11-06 02:25,chat,ZOE.49@EXAMPLE.COM,U.K.,Product issue,normal,43.63,198,3,FALSE,Kettle stopped working,<p>The kettle from order LH-81859 stopped working after one week.</p>
+T5104,2026-11-02 21:16,Email,nina.63@example.com,UK,returns,Normal,15.97,122,4,TRUE,How do I return this?,"I want to send back order LH-36920, it is the wrong size.
+
+Thanks,
+Nina"
+T5298,2026-11-05 19:37,email ,farid.39@example.com,gb,,,27.10,178,5,1,Cannot log in,"  I  cannot  log in to my account, the password reset email never arrives.   "
+T5247,2026-11-03 13:45,EMAIL,AMY.37@EXAMPLE.COM,UK,product_issue,low,£26,50,4,Yes,Kettle stopped working,"The kettle from order LH-78330 stopped working after one week.
+
+--
+Amy | Tel: 07700 900390"
+T5214,2026-11-02 20:14,Live Chat,ella.52@example.com,France,delivery,High,14.26,,4,0,Delivery to wrong address,The courier says order LH-16442 was delivered but nothing came to my address.
+T5290,2026-11-05 11:48,Live Chat,sara.52@example.com,gb,product_issue,Normal,£38.84,48,0,No,Missing parts,The shelf from order LH-83151 arrived with missing screws.
+T5007,2026-11-06 11:02,phone,liam.36@example.com,U.K.,Refunds,low,71.56,31,4,TRUE,How do I return this?,"I want to send back order LH-65120, it is the wrong size."
+T5060,2026-11-14 06:19,live chat,dev.57@example.com,United Kingdom,delivery,low,£13,262,5,TRUE,Delivery to wrong address,The courier says order LH-76910 was delivered but nothing came to my address.
+T5148,03/11/2026 19:21,E-mail,zoe.61@example.com,UK,BILLING,high,23.60,72,3,No,Charged twice,"I was charged twice for order LH-39144. Please fix this urgently.
+
+Sent from my iPhone"
+T5162,12/11/2026 18:37,EMAIL,JON.49@EXAMPLE.COM,Ireland,,normal,£55.07,-1,,TRUE,Cancel my order,"<p>Please cancel order LH-20269, I ordered it by mistake.</p>
+
+Thanks,
+Jon"
+T5189,Nov 03 2026 18:59,email ,nina.19@example.com,U.K.,product issue,high,8.92,134,5,yes,Missing parts,<p>The shelf from order LH-82614 arrived with missing screws.</p>
+T5056,2026-11-03 03:59,live chat,jon.42@example.com,UK,returns,Normal,£120.05,22,5,Y,Cancel my order,"<p>Please cancel order LH-94197, I ordered it by mistake.</p>"
+T5231,2026-11-08 09:02,Live Chat,chloe.54@example.com,United Kingdom,Billing,normal,£10,37,4,FALSE,VAT invoice needed,"  <p>Can  you  send me a VAT invoice for order LH-37614?</p>   
+
+Sent from my iPhone"
+T5203,2026-11-11 18:10,Live Chat,amy.86@example.com,UK,account,High,25.22,206,4,FALSE,Delete my account,"<p>Please delete my account and my personal data.</p>
+
+--
+Amy | Tel: 07700 900209"
+T5025,Nov 05 2026 03:21,Phone,liam.98@example.com,U.K.,,normal,£25.69,83,3,FALSE,Missing parts,"<p>The shelf from order LH-96220 arrived with missing screws.</p>
+
+--
+Liam | Tel: 07700 900140"
+T5287,06/11/2026 11:29,E-mail,hari.27@example.com,gb,Shipping,Normal,120.08,-1,2,0,Delivery to wrong address,<p>The courier says order LH-28402 was delivered but nothing came to my address.</p>
+T5206,2026-11-05 07:11,live chat,priya.16@example.com,UK,Payment,normal,£36.25,323,,TRUE,Charged twice,I was charged twice for order LH-98409. Please fix this urgently.
+T5255,2026-11-04 13:21,chat,priya.64@example.com,uk ,Faulty product,high,£30.50,41,N/A,N,Headphones not pairing,"The headphones from order LH-81532 will not pair with my phone.
+
+Sent from my iPhone"
+T5061,2026-11-09 09:47,Live Chat,raj.87@example.com,Germany,Delivery,normal,98.13,57,N/A,Y,Delivery to wrong address,<p>The courier says order LH-45073 was delivered but nothing came to my address.</p>
+T5170,08/11/2026 06:57,Live Chat,ben.77@example.com,gb,shipping,normal,,92,5,yes,Where is my parcel?,"  My  order  LH-82288 still has not arrived and the tracking has not changed for five days.   
+
+--
+Ben | Tel: 07700 900827"
+T5074,12/11/2026 16:09,phone,maya.57@example.com,U.K.,product issue,normal,£44.30,29,3,yes,Kettle stopped working,The kettle from order LH-57378 stopped working after one week.
+T5219,11/11/2026 22:57,email ,jon.31@example.com,U.K.,Faulty product,normal,£34.37,91,3,TRUE,Headphones not pairing,"The headphones from order LH-56760 will not pair with my phone.
+
+--
+Jon | Tel: 07700 900671"
+T5241,12/11/2026 11:03,chat,nina.80@example.com,United Kingdom,delivery,,38.06,-1,4,Y,Delivery to wrong address,  The  courier  says order LH-16247 was delivered but nothing came to my address.   
+T5159,09/11/2026 15:00,Email,kemi.24@example.com,U.K.,Billing,normal,£27.15,58,1,TRUE,Discount code did not work,"My discount code was not applied to order LH-78883.
+
+--
+Kemi | Tel: 07700 900103"
+T5245,2026-11-13 22:52,web form,kemi.55@example.com,United Kingdom,Login,High,86.32,182,N/A,Y,Cannot log in,"  I  cannot  log in to my account, the password reset email never arrives.   
+
+Thanks,
+Kemi"
+T5124,Nov 13 2026 00:58,web form,ella.48@example.com,United Kingdom,,P1,£8.98,,5,No,Kettle stopped working,"The kettle from order LH-25747 stopped working after one week.
+
+--
+Ella | Tel: 07700 900881"
+T5196,Nov 15 2026 15:04,WEB,grace.77@example.com,gb,shipping ,low,£22.16,-1,0,0,Delivery to wrong address,"The courier says order LH-75718 was delivered but nothing came to my address.
+
+Sent from my iPhone"
+T5031,Nov 09 2026 06:35,Chat,hari.44@example.com,United Kingdom,Billing,normal,£15.13,96,4,0,Discount code did not work,"My discount code was not applied to order LH-15426.
+
+--
+Hari | Tel: 07700 900776"
+T5066,Nov 11 2026 01:57,email,sara.48@example.com,United Kingdom,BILLING,normal,unknown,64,4,no,Discount code did not work,<p>My discount code was not applied to order LH-68669.</p>
+T5105,2026-11-13 21:02,WEB,priya.75@example.com,U.K.,shipping ,high,£60.64,83,4,TRUE,Where is my parcel?,"My order LH-19107 still has not arrived and the tracking has not changed for five days.
+
+Thanks,
+Priya"
+T5132,2026-11-10 02:21,email,zoe.73@example.com,UK,,high,11.30,39,3,1,Cannot log in,"I cannot log in to my account, the password reset email never arrives.
+
+Thanks,
+Zoe"
+T5220,2026-11-07 10:07,Live Chat,sara.27@example.com,uk ,account,normal,16.59,18,N/A,Yes,Cannot log in,"I cannot log in to my account, the password reset email never arrives.
+
+--
+Sara | Tel: 07700 900352"
+T5114,2026-11-16 06:15,Email,kemi.66@example.com,U.K.,Shipping,normal,£37,-1,0,no,Where is my parcel?,"  My  order  LH-92320 still has not arrived and the tracking has not changed for five days.   
+
+Thanks,
+Kemi"
+T5157,2026-11-15 01:26,Live Chat,isla.54@example.com,uk ,,Normal,10.89,125,0,Yes,Cancel my order,"  Please  cancel  order LH-84403, I ordered it by mistake.   
+
+--
+Isla | Tel: 07700 900655"
+T5008,2026-11-13 02:15,web,tom.57@example.com,uk ,Billing,high,20.49,37,N/A,Yes,Discount code did not work,"My discount code was not applied to order LH-75428.
+
+Sent from my iPhone"
+T5218,Nov 11 2026 19:15,email ,grace.42@example.com,uk ,,High,£18,57,3,yes,Delete my account,<p>Please delete my account and my personal data.</p>
+T5091,2026-11-04 11:18,EMAIL,farid.67@example.com,UK,returns,High,25.94,63,0,Y,Refund not received,"  <p>I  returned  order LH-22747 two weeks ago and I am still waiting for my refund.</p>   
+
+Thanks,
+Farid"
+T5010,2026-11-15 09:56,email ,chloe.21@example.com,U.K.,Payment,Normal,7.10,36,N/A,No,Discount code did not work,"<p>My discount code was not applied to order LH-49032.</p>
+
+Thanks,
+Chloe"
+T5268,2026-11-09 18:30,chat,nina.96@example.com,U.K.,Delivery,normal,£67.82,92,4,Y,Where is my parcel?,"<p>My order LH-58423 still has not arrived and the tracking has not changed for five days.</p>
+
+--
+Nina | Tel: 07700 900112"
+T5018,13/11/2026 06:10,EMAIL,hari.50@example.com,Deutschland,Payment,Normal,£71.77,99999,4,yes,Discount code did not work,My discount code was not applied to order LH-94251.
+T5289,12/11/2026 01:28,web form,kemi.87@example.com,uk ,returns,high,14.62,162,2,FALSE,Cancel my order,"Please cancel order LH-65874, I ordered it by mistake.
+
+Sent from my iPhone"
+T5174,2026-11-14 04:18,live chat,hari.24@example.com,U.K.,Delivery,low,76.86,53,0,Y,Delivery to wrong address,The courier says order LH-94407 was delivered but nothing came to my address.
+T5071,08/11/2026 18:52,email ,hari.98@example.com,gb,product issue,normal,57.07,148,5,N,Kettle stopped working,The kettle from order LH-81229 stopped working after one week.
+T5262,2026-11-09 05:07,Web form,omar.44@example.com,gb,Payment,urgent,166.72,35,3,yes,Charged twice,<p>I was charged twice for order LH-55705. Please fix this urgently.</p>
+T5235,15/11/2026 19:27,EMAIL,chloe.49@example.com,U.K.,Refund,normal,£55.00,157,2,TRUE,Cancel my order,"  <p>Please  cancel  order LH-32058, I ordered it by mistake.</p>   
+
+--
+Chloe | Tel: 07700 900818"
+T5248,2026-11-11 02:21,E-mail,jon.25@example.com,United Kingdom,Billing,normal,80.96,43,2,0,VAT invoice needed,"  <p>Can  you  send me a VAT invoice for order LH-20144?</p>   
+
+--
+Jon | Tel: 07700 900658"
+T5227,2026-11-10 22:38,web,grace.83@example.com,United Kingdom,Delivery,low,£45.83,58,5,Yes,Tracking link broken,<p>The tracking link for order LH-57231 shows an error page.</p>
+T5145,15/11/2026 22:06,Chat,omar.22@example.com,U.K.,Refund,Normal,£19.42,91,N/A,no,Refund not received,"I returned order LH-25679 two weeks ago and I am still waiting for my refund.
+
+Thanks,
+Omar"
+T5032,2026-11-11 11:33,E-mail,maya.82@example.com,gb,,P1,246.18,100,5,no,Cannot log in,"I cannot log in to my account, the password reset email never arrives."
+T5308,2026-11-08 09:02,Live Chat,chloe.54@example.com,United Kingdom,Billing,normal,£10,37,4,FALSE,VAT invoice needed,"  <p>Can  you  send me a VAT invoice for order LH-37614?</p>   
+
+Sent from my iPhone"
+T5234,12/11/2026 18:17,Live Chat,liam.50@example.com,UK,,Normal,unknown,173,2,yes,Kettle stopped working,  <p>The  kettle  from order LH-38234 stopped working after one week.</p>   
+T5067,2026-11-15 10:44,Phone,kemi.74@example.com,gb,Payment,normal,£21.51,20,5,TRUE,VAT invoice needed,  Can  you  send me a VAT invoice for order LH-12832?   
+T5116,09/11/2026 13:34,email,ELLA.72@EXAMPLE.COM,gb,billing,high,,83,N/A,no,Charged twice,"  I  was  charged twice for order LH-77205. Please fix this urgently.   
+
+Sent from my iPhone"
+T5232,Nov 06 2026 20:18,web form,grace.53@example.com,gb,product issue,low,31.94,11,1,Y,Headphones not pairing,"The headphones from order LH-33312 will not pair with my phone.
+
+Sent from my iPhone"
+T5286,2026-11-13 06:38,Chat,ISLA.50@EXAMPLE.COM,gb,login issue,,40.83,37,5,Y,Delete my account,"<p>Please delete my account and my personal data.</p>
+
+Sent from my iPhone"
+T5234,12/11/2026 18:17,Live Chat,liam.50@example.com,UK,,Normal,unknown,173,2,yes,Kettle stopped working,  <p>The  kettle  from order LH-38234 stopped working after one week.</p>   
+T5086,2026-11-02 11:23,Live Chat,ben.25@example.com,UK,Shipping,low,50.13,120,,yes,Delivery to wrong address,"The courier says order LH-71851 was delivered but nothing came to my address.
+
+--
+Ben | Tel: 07700 900592"
+T5299,12/11/2026 15:15,Email,grace.47@example.com,uk ,,high,£30.80,57,4,Y,Tracking link broken,The tracking link for order LH-77416 shows an error page.
+T5154,2026-11-09 20:54,email,kemi.71@example.com,United Kingdom,delivery,normal,£27.70,222,0,TRUE,Delivery to wrong address,  The  courier  says order LH-58603 was delivered but nothing came to my address.   
+T5092,2026-11-04 08:41,Live Chat,liam.75@example.com,UK,Billing,normal,12.33,112,0,Yes,VAT invoice needed,"Can you send me a VAT invoice for order LH-28475?
+
+Thanks,
+Liam"
+T5265,2026-11-05 08:02,web,grace.85@example.com,Germany,delivery,normal,£20.31,100,,1,Tracking link broken,"<p>The tracking link for order LH-28423 shows an error page.</p>
+
+Sent from my iPhone"
+T5293,2026-11-02 11:17,email,PRIYA.29@EXAMPLE.COM,Ireland,Billing,High,19.04,47,N/A,yes,VAT invoice needed,Can you send me a VAT invoice for order LH-78430?
+T5273,12/11/2026 16:45,email ,sara.72@example.com,UK,,normal,£143,25,5,yes,Change my email address,<p>How do I change the email address on my account?</p>
+T5249,2026-11-15 08:47,Email,tom.10@example.com,Germany,shipping ,low,8.93,,4,Y,Tracking link broken,"The tracking link for order LH-86735 shows an error page.
+
+Thanks,
+Tom"
+T5043,2026-11-04 22:14,Chat,isla.56@example.com,France,,low,16.94,186,N/A,No,Refund not received,"I returned order LH-15532 two weeks ago and I am still waiting for my refund.
+
+--
+Isla | Tel: 07700 900395"
+T5122,Nov 02 2026 18:48,web form,kemi.12@example.com,uk ,delivery,normal,34.11,,2,no,Tracking link broken,"<p>The tracking link for order LH-83768 shows an error page.</p>
+
+Thanks,
+Kemi"
+T5135,Nov 10 2026 00:25,Live Chat,ZOE.83@EXAMPLE.COM,IE,Delivery,low,75.10,93,5,yes,Delivery to wrong address,The courier says order LH-15463 was delivered but nothing came to my address.
+T5033,2026-11-08 09:28,phone,tom.15@example.com,U.K.,Product issue,high,£5.72,34,2,Y,Missing parts,The shelf from order LH-56145 arrived with missing screws.
+T5018,13/11/2026 06:10,EMAIL,hari.50@example.com,Deutschland,Payment,Normal,£71.77,99999,4,yes,Discount code did not work,My discount code was not applied to order LH-94251.
+T5125,2026-11-09 09:52,live chat,tom.18@example.com,france,Delivery,,46.61,73,4,1,Where is my parcel?,  <p>My  order  LH-63216 still has not arrived and the tracking has not changed for five days.</p>   
+T5022,2026-11-06 05:26,Email,tom.30@example.com,U.K.,Delivery,normal,47.05,16,4,TRUE,Tracking link broken,The tracking link for order LH-22068 shows an error page.
+T5021,08/11/2026 18:12,EMAIL,sara.24@example.com,United Kingdom,Shipping,P1,15.55,103,5,Y,Delivery to wrong address,The courier says order LH-29721 was delivered but nothing came to my address.
+T5238,12/11/2026 13:44,Email,liam.49@example.com,Germany,Login,normal,£11.20,86,0,Y,Delete my account,"Please delete my account and my personal data.
+
+--
+Liam | Tel: 07700 900669"
+T5297,2026-11-07 20:23,Email,ben.55@example.com,UK,delivery,P1,£75.23,131,5,Yes,Delivery to wrong address,<p>The courier says order LH-18401 was delivered but nothing came to my address.</p>
+T5062,2026-11-10 11:17,chat,amy.67@example.com,United Kingdom,,High,£66.26,29,N/A,yes,VAT invoice needed,"Can you send me a VAT invoice for order LH-22273?
+
+--
+Amy | Tel: 07700 900623"
+T5079,08/11/2026 12:42,chat,zoe.96@example.com,Ireland,Shipping,normal,167.73,-1,4,yes,Where is my parcel?,"My order LH-40635 still has not arrived and the tracking has not changed for five days.
+
+Thanks,
+Zoe"
+T5198,2026-11-09 20:45,Web form,liam.90@example.com,uk ,Login,normal,10.39,177,0,No,Cannot log in,"<p>I cannot log in to my account, the password reset email never arrives.</p>
+
+Thanks,
+Liam"
+T5169,2026-11-09 11:36,Chat,raj.40@example.com,United Kingdom,shipping ,low,£50.50,95,0,TRUE,Where is my parcel?,My order LH-87083 still has not arrived and the tracking has not changed for five days.
+T5005,09/11/2026 07:06,E-mail,dev.96@example.com,uk ,,normal,34.34,19 min,N/A,Yes,Charged twice,"I was charged twice for order LH-94423. Please fix this urgently.
+
+Thanks,
+Dev"
+T5141,Nov 06 2026 23:40,chat,tom.60@example.com,U.K.,Shipping,urgent,£17.76,52,N/A,yes,Delivery to wrong address,"The courier says order LH-24596 was delivered but nothing came to my address.
+
+Thanks,
+Tom"
+T5083,2026-11-08 15:23,EMAIL,kemi.65@example.com,uk ,Refund,high,45.56,11,5,yes,Cancel my order,"Please cancel order LH-96597, I ordered it by mistake."
+T5239,03/11/2026 08:41,chat,liam.40@example.com,gb,shipping ,high,,29,3,no,Where is my parcel?,  My  order  LH-76590 still has not arrived and the tracking has not changed for five days.   
+T5179,Nov 06 2026 04:00,E-mail,ZOE.14@EXAMPLE.COM,U.K.,Shipping,P1,£14.90,22,1,Yes,Where is my parcel?,<p>My order LH-72531 still has not arrived and the tracking has not changed for five days.</p>
+T5139,2026-11-10 21:16,Email,amy.87@example.com,UK,,High,27.59,83,4,FALSE,Kettle stopped working,"The kettle from order LH-40373 stopped working after one week.
+
+Sent from my iPhone"
+T5244,12/11/2026 03:25,Chat,dev.12@example.com,United Kingdom,refund,,48.00,82,5,no,Cancel my order,"Please cancel order LH-63420, I ordered it by mistake.
+
+--
+Dev | Tel: 07700 900954"
+T5096,2026-11-15 13:26,email,amy.13@example.com,gb,shipping ,high,£23.13,74,2,yes,Tracking link broken,The tracking link for order LH-33293 shows an error page.
+T5304,2026-11-11 07:33,live chat,dev.75@example.com,UK,BILLING,normal,£9.80,57,4,Yes,VAT invoice needed,"Can you send me a VAT invoice for order LH-74818?
+
+Thanks,
+Dev"
+T5051,2026-11-11 14:55,Web form,ella.36@example.com,U.K.,,normal,22.72,132 min,N/A,1,Delivery to wrong address,The courier says order LH-89635 was delivered but nothing came to my address.
+T5250,2026-11-04 05:09,EMAIL,nina.92@example.com,UK,BILLING,normal,14.02,73,0,yes,Discount code did not work,  My  discount  code was not applied to order LH-79037.   
+T5160,2026-11-08 14:07,email,sara.48@example.com,uk ,Payment,normal,£190.78,10,4,Yes,Discount code did not work,My discount code was not applied to order LH-58640.
+T5077,Nov 04 2026 12:40,EMAIL,tom.28@example.com,uk ,account,normal,£94.93,89,0,Y,Delete my account,"Please delete my account and my personal data.
+
+Sent from my iPhone"
+T5028,09/11/2026 10:23,email,chloe.53@example.com,U.K.,Faulty product,normal,n/a,239,1,No,Missing parts,The shelf from order LH-16675 arrived with missing screws.
+T5130,2026-11-06 04:15,chat,chloe.21@example.com,U.K.,Delivery,P1,11.36,128,5,yes,Tracking link broken,<p>The tracking link for order LH-29511 shows an error page.</p>
+T5046,2026-11-11 13:09,Chat,nina.57@example.com,Deutschland,refund,normal,43.97,99,,0,Cancel my order,"Please cancel order LH-37260, I ordered it by mistake.
+
+Thanks,
+Nina"
+T5129,2026-11-12 22:42,Chat,kemi.59@example.com,U.K.,,Normal,23.14,62,2,TRUE,Change my email address,"  How  do  I change the email address on my account?   
+
+--
+Kemi | Tel: 07700 900685"
+T5204,2026-11-14 05:47,Chat,TOM.69@EXAMPLE.COM,ireland,,Normal,16.39,86,4,yes,Cancel my order,"  Please  cancel  order LH-79603, I ordered it by mistake.   
+
+Thanks,
+Tom"
+T5001,2026-11-14 08:29,email ,isla.86@example.com,DE,login issue,low,£28.42,-1,0,N,Change my email address,"<p>How do I change the email address on my account?</p>
+
+Sent from my iPhone"
+T5269,2026-11-07 17:32,Chat,farid.39@example.com,DE,BILLING,,19.76,19,4,N,VAT invoice needed,Can you send me a VAT invoice for order LH-81928?
+T5188,04/11/2026 15:01,Email,hari.26@example.com,United Kingdom,Faulty product,normal,32.19,25 min,5,1,Headphones not pairing,The headphones from order LH-38492 will not pair with my phone.
+T5306,2026-11-15 07:17,Chat,CHLOE.55@EXAMPLE.COM,gb,Product issue,normal,£30.40,116,0,TRUE,Missing parts,<p>The shelf from order LH-57492 arrived with missing screws.</p>
+T5076,2026-11-08 12:15,live chat,zoe.91@example.com,IE,product_issue,low,£5.31,18,4,No,Headphones not pairing,"<p>The headphones from order LH-75553 will not pair with my phone.</p>
+
+--
+Zoe | Tel: 07700 900963"
+T5226,15/11/2026 21:05,EMAIL,ELLA.64@EXAMPLE.COM,uk ,,normal,59.84,,0,no,Charged twice,"I was charged twice for order LH-16943. Please fix this urgently.
+
+--
+Ella | Tel: 07700 900393"
+T5088,2026-11-08 03:04,web form,dev.90@example.com,DE,delivery,urgent,£59.28,118,0,0,Delivery to wrong address,The courier says order LH-50940 was delivered but nothing came to my address.
+T5213,Nov 06 2026 01:49,E-mail,omar.36@example.com,gb,Refunds,low,39.57,,3,FALSE,Refund not received,  I  returned  order LH-58875 two weeks ago and I am still waiting for my refund.   
+T5223,2026-11-10 15:58,Chat,amy.15@example.com,UK,billing,normal,£12.77,28,,Yes,VAT invoice needed,  Can  you  send me a VAT invoice for order LH-82059?   
+T5205,06/11/2026 04:21,EMAIL,kemi.74@example.com,Ireland,returns,normal,15.45,77,0,No,Refund not received,"<p>I returned order LH-41996 two weeks ago and I am still waiting for my refund.</p>
+
+--
+Kemi | Tel: 07700 900565"
+T5030,2026-11-05 21:33,WEB,nina.81@example.com,uk ,Product issue,low,26.46,-1,3,No,Kettle stopped working,The kettle from order LH-64954 stopped working after one week.
+T5246,2026-11-05 00:29,Chat,isla.15@example.com,United Kingdom,Shipping,High,£74.73,162,2,no,Where is my parcel?,My order LH-68134 still has not arrived and the tracking has not changed for five days.
+T5003,2026-11-14 21:45,chat,hari.17@example.com,United Kingdom,login issue,urgent,38.63,118,4,yes,Delete my account,Please delete my account and my personal data.
+T5142,2026-11-03 05:23,chat,ben.16@example.com,Ireland,delivery,Normal,£100.90,75,3,Y,Delivery to wrong address,"<p>The courier says order LH-99640 was delivered but nothing came to my address.</p>
+
+Thanks,
+Ben"
+T5065,Nov 15 2026 08:42,Email,dev.15@example.com,United Kingdom,login issue,urgent,£162.37,65 min,1,yes,Delete my account,"<p>Please delete my account and my personal data.</p>
+
+Sent from my iPhone"
+T5281,2026-11-04 19:33,web,amy.91@example.com,gb,billing,high,n/a,-,3,FALSE,Discount code did not work,  My  discount  code was not applied to order LH-67605.   
+T5266,13/11/2026 06:48,Chat,chloe.31@example.com,France,,normal,£95.87,72,3,Yes,Tracking link broken,"The tracking link for order LH-73259 shows an error page.
+
+Sent from my iPhone"
+T5185,2026-11-11 00:55,Web form,chloe.56@example.com,uk ,refund,normal,£18.72,99,0,FALSE,Refund not received,"I returned order LH-63196 two weeks ago and I am still waiting for my refund.
+
+Thanks,
+Chloe"
+T5242,2026-11-06 18:04,Phone,AMY.14@EXAMPLE.COM,United Kingdom,login issue,normal,47.46,70,N/A,Yes,Cannot log in,"  I  cannot  log in to my account, the password reset email never arrives.   
+
+Thanks,
+Amy"
+T5272,06/11/2026 07:36,email,DEV.33@EXAMPLE.COM,gb,,high,n/a,48,3,1,Kettle stopped working,"The kettle from order LH-92109 stopped working after one week.
+
+Thanks,
+Dev"
+T5222,2026-11-11 14:06,email ,SARA.45@EXAMPLE.COM,uk ,delivery,normal,£22.56,72,4,yes,Where is my parcel?,"My order LH-61499 still has not arrived and the tracking has not changed for five days.
+
+Thanks,
+Sara"
+T5153,2026-11-12 02:44,Email,hari.42@example.com,ireland,,,£67.97,59,,1,Tracking link broken,The tracking link for order LH-22445 shows an error page.
+T5109,Nov 06 2026 11:55,web,omar.21@example.com,UK,Shipping,,27.61,340,1,FALSE,Delivery to wrong address,<p>The courier says order LH-60028 was delivered but nothing came to my address.</p>
+T5253,08/11/2026 11:03,EMAIL,nina.67@example.com,United Kingdom,shipping,low,£168.52,32,0,yes,Tracking link broken,"The tracking link for order LH-93246 shows an error page.
+
+--
+Nina | Tel: 07700 900646"
+T5267,2026-11-09 00:18,web,liam.68@example.com,IE,returns,low,,101,3,Y,Cancel my order,"Please cancel order LH-37984, I ordered it by mistake."
+T5161,13/11/2026 16:53,live chat,grace.76@example.com,france,shipping,normal,£39.32,25,5,Yes,Where is my parcel?,"<p>My order LH-97600 still has not arrived and the tracking has not changed for five days.</p>
+
+--
+Grace | Tel: 07700 900754"
+T5040,2026-11-06 19:13,Chat,maya.40@example.com,United Kingdom,product_issue,normal,27.40,142,2,no,Kettle stopped working,"The kettle from order LH-45516 stopped working after one week.
+
+Sent from my iPhone"
+T5029,Nov 08 2026 13:20,E-mail,tom.94@example.com,gb,,high,16.00,-1,,yes,Change my email address,"How do I change the email address on my account?
+
+--
+Tom | Tel: 07700 900310"
+T5135,Nov 10 2026 00:25,Live Chat,ZOE.83@EXAMPLE.COM,IE,Delivery,low,75.10,93,5,yes,Delivery to wrong address,The courier says order LH-15463 was delivered but nothing came to my address.
+T5270,Nov 08 2026 20:39,live chat,zoe.18@example.com,UK,login issue,normal,£105,170,2,yes,Cannot log in,"I cannot log in to my account, the password reset email never arrives."
+T5127,2026-11-02 15:21,WEB,dev.14@example.com,United Kingdom,delivery,high,26.71,82,,no,Tracking link broken,The tracking link for order LH-91316 shows an error page.
+T5131,2026-11-10 05:01,EMAIL,maya.23@example.com,Deutschland,shipping,High,95.30,66,N/A,No,Tracking link broken,"The tracking link for order LH-88163 shows an error page.
+
+Sent from my iPhone"
+T5209,06/11/2026 03:08,email,kemi.91@example.com,gb,refund,Normal,£46.16,18,3,0,How do I return this?,"<p>I want to send back order LH-39336, it is the wrong size.</p>
+
+Sent from my iPhone"
+T5279,2026-11-13 02:33,email,jon.85@example.com,IE,shipping,High,n/a,120,3,yes,Where is my parcel?,"<p>My order LH-58245 still has not arrived and the tracking has not changed for five days.</p>
+
+Sent from my iPhone"
+T5093,2026-11-02 13:27,Web form,dev.92@example.com,UK,Refund,normal,151.68,75,2,TRUE,Refund not received,I returned order LH-98887 two weeks ago and I am still waiting for my refund.
+T5224,02/11/2026 18:28,Live Chat,liam.31@example.com,UK,refund,normal,186.74,63,,FALSE,Refund not received,<p>I returned order LH-38642 two weeks ago and I am still waiting for my refund.</p>
+T5202,2026-11-13 22:22,Chat,maya.85@example.com,U.K.,Billing,low,£13,95,4,1,Discount code did not work,"  My  discount  code was not applied to order LH-31404.   
+
+--
+Maya | Tel: 07700 900879"
+T5110,Nov 03 2026 03:52,live chat,priya.15@example.com,United Kingdom,Billing,normal,n/a,121,,yes,Discount code did not work,My discount code was not applied to order LH-33588.
+T5150,10/11/2026 00:54,web,raj.26@example.com,UK,account,low,£35.31,147,3,Y,Change my email address,How do I change the email address on my account?
+T5192,2026-11-02 18:14,phone,raj.77@example.com,United Kingdom,product issue,,£30.56,27,5,No,Missing parts,The shelf from order LH-16358 arrived with missing screws.
+T5210,Nov 08 2026 00:52,email ,sara.98@example.com,UK,Refund,P1,£21,234,5,Y,Refund not received,  I  returned  order LH-81236 two weeks ago and I am still waiting for my refund.   
+T5138,Nov 10 2026 22:30,chat,maya.57@example.com,uk ,BILLING,urgent,43.71,,4,TRUE,Charged twice,"I was charged twice for order LH-80454. Please fix this urgently.
+
+Sent from my iPhone"
+T5144,2026-11-10 20:10,chat,DEV.17@EXAMPLE.COM,uk ,,normal,42.45,112 min,0,FALSE,Where is my parcel?,"My order LH-36173 still has not arrived and the tracking has not changed for five days.
+
+Thanks,
+Dev"
+T5191,2026-11-11 23:52,Chat,zoe.34@example.com,IE,shipping,high,46.72,0,5,Yes,Delivery to wrong address,  <p>The  courier  says order LH-77042 was delivered but nothing came to my address.</p>   
+T5277,13/11/2026 18:24,WEB,tom.85@example.com,IE,Refunds,normal,31.48,15,5,no,Cancel my order,"Please cancel order LH-76006, I ordered it by mistake."
+T5271,Nov 03 2026 03:42,WEB,omar.92@example.com,ireland,,,£91,-,,yes,VAT invoice needed,<p>Can you send me a VAT invoice for order LH-20843?</p>
+T5068,2026-11-07 04:49,chat,grace.27@example.com,Deutschland,,normal,52.87,78,5,yes,Missing parts,"The shelf from order LH-66795 arrived with missing screws.
+
+Sent from my iPhone"
+T5037,Nov 02 2026 09:20,phone,farid.69@example.com,gb,BILLING,High,£45,64,4,Yes,Charged twice,  I  was  charged twice for order LH-99258. Please fix this urgently.   
+T5118,13/11/2026 08:17,E-mail,ella.88@example.com,FR,Payment,low,6.90,56,,FALSE,Charged twice,"I was charged twice for order LH-82338. Please fix this urgently.
+
+Thanks,
+Ella"
+T5165,Nov 06 2026 18:43,Email,priya.21@example.com,uk ,Refund,low,£22.50,97,4,Yes,How do I return this?,"I want to send back order LH-28283, it is the wrong size."
+T5301,08/11/2026 18:12,EMAIL,sara.24@example.com,United Kingdom,Shipping,P1,15.55,103,5,Y,Delivery to wrong address,The courier says order LH-29721 was delivered but nothing came to my address.
+T5128,2026-11-09 23:40,Web form,jon.16@example.com,United Kingdom,Delivery,normal,£32.10,356,4,Yes,Tracking link broken,"The tracking link for order LH-87442 shows an error page.
+
+Thanks,
+Jon"
+T5168,2026-11-10 06:18,web form,maya.52@example.com,U.K.,Refunds,low,,220 min,N/A,1,Cancel my order,"<p>Please cancel order LH-24898, I ordered it by mistake.</p>
+
+Sent from my iPhone"
+T5221,Nov 06 2026 08:56,Web form,maya.38@example.com,IE,login issue,normal,£36.95,114,4,FALSE,Delete my account,Please delete my account and my personal data.
+T5225,2026-11-02 10:18,Chat,jon.24@example.com,U.K.,product issue,normal,£15.91,144,4,No,Headphones not pairing,"<p>The headphones from order LH-19278 will not pair with my phone.</p>
+
+--
+Jon | Tel: 07700 900674"
+T5283,Nov 05 2026 06:49,email,kemi.95@example.com,France,BILLING,Normal,£140,257,,Yes,Discount code did not work,"<p>My discount code was not applied to order LH-80231.</p>
+
+Sent from my iPhone"
+T5146,2026-11-09 12:48,E-mail,ben.81@example.com,Deutschland,BILLING,normal,£62.88,-1,4,Y,Charged twice,I was charged twice for order LH-42977. Please fix this urgently.
+T5055,2026-11-07 13:00,email,maya.78@example.com,United Kingdom,Delivery,low,10.17,84,4,no,Where is my parcel?,"<p>My order LH-93785 still has not arrived and the tracking has not changed for five days.</p>
+
+--
+Maya | Tel: 07700 900159"
+T5136,2026-11-05 22:43,web form,priya.44@example.com,IE,shipping,Normal,51.31,166,4,No,Where is my parcel?,"My order LH-78233 still has not arrived and the tracking has not changed for five days.
+
+Sent from my iPhone"
+T5069,2026-11-06 09:53,Web form,hari.72@example.com,IE,shipping,Normal,19.15,21,2,1,Where is my parcel?,"<p>My order LH-27789 still has not arrived and the tracking has not changed for five days.</p>
+
+Sent from my iPhone"
+T5103,Nov 09 2026 16:17,E-mail,raj.34@example.com,gb,account,urgent,210.33,107,0,Yes,Change my email address,"How do I change the email address on my account?
+
+Thanks,
+Raj"
+T5081,Nov 14 2026 07:45,WEB,maya.65@example.com,United Kingdom,,urgent,£20,43,4,no,Cancel my order,"<p>Please cancel order LH-71743, I ordered it by mistake.</p>"
+T5207,Nov 04 2026 21:56,email ,maya.76@example.com,UK,product_issue,Normal,£51.53,231,4,no,Kettle stopped working,The kettle from order LH-16530 stopped working after one week.
+T5009,2026-11-14 20:11,email ,ella.23@example.com,Ireland,login issue,normal,£88.68,205 min,2,N,Delete my account,"<p>Please delete my account and my personal data.</p>
+
+Sent from my iPhone"
+T5211,03/11/2026 10:03,Web form,omar.31@example.com,U.K.,Shipping,low,unknown,21,,TRUE,Delivery to wrong address,"The courier says order LH-21914 was delivered but nothing came to my address.
+
+Thanks,
+Omar"
+T5059,2026-11-03 15:47,live chat,KEMI.97@EXAMPLE.COM,United Kingdom,Refund,urgent,25.59,-,4,yes,Refund not received,"I returned order LH-44072 two weeks ago and I am still waiting for my refund.
+
+Sent from my iPhone"
+T5015,2026-11-08 09:47,Live Chat,grace.63@example.com,uk ,,,58.33,,,1,How do I return this?,"I want to send back order LH-76324, it is the wrong size.
+
+Thanks,
+Grace"
+T5199,03/11/2026 01:34,EMAIL,maya.62@example.com,U.K.,,low,£49.23,74,4,Yes,Delivery to wrong address,"  The  courier  says order LH-43414 was delivered but nothing came to my address.   
+
+Thanks,
+Maya"
+T5197,2026-11-10 13:49,Email,priya.56@example.com,United Kingdom,shipping ,High,£31.59,29,5,yes,Delivery to wrong address,The courier says order LH-52779 was delivered but nothing came to my address.
+T5216,2026-11-13 17:57,email,jon.74@example.com,DE,Login,normal,£69.35,28,3,yes,Cannot log in,"I cannot log in to my account, the password reset email never arrives."
+T5260,Nov 13 2026 17:56,WEB,omar.82@example.com,United Kingdom,returns,normal,£91.90,115,5,0,How do I return this?,"I want to send back order LH-84957, it is the wrong size."
+T5176,2026-11-06 16:31,email,omar.82@example.com,U.K.,product issue,High,28.68,62,N/A,FALSE,Missing parts,"The shelf from order LH-65806 arrived with missing screws.
+
+Sent from my iPhone"
+T5057,2026-11-03 01:05,live chat,chloe.39@example.com,U.K.,shipping ,low,35.32,102,3,FALSE,Tracking link broken,  The  tracking  link for order LH-77783 shows an error page.   
+T5263,Nov 14 2026 13:39,Live Chat,tom.79@example.com,uk ,,normal,£16.51,,,yes,Charged twice,I was charged twice for order LH-18675. Please fix this urgently.
+T5282,Nov 07 2026 12:18,Email,jon.71@example.com,ireland,,high,25.80,150,5,Yes,Cannot log in,"  I  cannot  log in to my account, the password reset email never arrives.   
+
+Sent from my iPhone"
+T5164,2026-11-09 13:40,EMAIL,zoe.34@example.com,U.K.,shipping,high,£83.68,143,5,yes,Where is my parcel?,My order LH-77835 still has not arrived and the tracking has not changed for five days.
+T5237,Nov 08 2026 06:05,EMAIL,hari.85@example.com,United Kingdom,product issue,normal,£53,2,N/A,FALSE,Missing parts,The shelf from order LH-64187 arrived with missing screws.
+T5070,2026-11-04 21:02,Chat,hari.12@example.com,uk ,delivery,normal,£35.36,83,3,Yes,Tracking link broken,"The tracking link for order LH-40566 shows an error page.
+
+Sent from my iPhone"
+T5098,2026-11-15 22:19,E-mail,farid.95@example.com,france,refund,normal,43.47,113,4,yes,Refund not received,"I returned order LH-51633 two weeks ago and I am still waiting for my refund.
+
+Thanks,
+Farid"
+T5119,2026-11-16 05:46,Live Chat,ella.61@example.com,France,Shipping,normal,49.65,,0,No,Delivery to wrong address,The courier says order LH-70243 was delivered but nothing came to my address.
+T5042,2026-11-10 23:13,EMAIL,omar.28@example.com,gb,Shipping,P1,84.73,36,5,No,Tracking link broken,"  The  tracking  link for order LH-86120 shows an error page.   
+
+Sent from my iPhone"
+T5063,2026-11-02 21:34,Email,nina.45@example.com,France,Faulty product,high,57.39,98,5,1,Kettle stopped working,"  The  kettle  from order LH-96282 stopped working after one week.   
+
+Thanks,
+Nina"
+T5261,2026-11-04 04:30,web form,GRACE.55@EXAMPLE.COM,gb,login issue,normal,49.56,61,0,1,Cannot log in,"I cannot log in to my account, the password reset email never arrives."
+T5256,Nov 14 2026 02:03,EMAIL,hari.57@example.com,United Kingdom,Login,normal,£65.03,113,N/A,yes,Change my email address,"How do I change the email address on my account?
+
+Sent from my iPhone"
+T5044,2026-11-15 16:16,live chat,raj.26@example.com,gb,product issue,normal,£77.65,88,4,1,Headphones not pairing,The headphones from order LH-53382 will not pair with my phone.
+T5163,07/11/2026 07:54,email ,ella.50@example.com,UK,delivery,low,127.61,180,,Yes,Where is my parcel?,"My order LH-32667 still has not arrived and the tracking has not changed for five days.
+
+Sent from my iPhone"
+T5156,Nov 06 2026 11:18,Web form,priya.54@example.com,United Kingdom,product_issue,low,164.47,71,0,no,Headphones not pairing,The headphones from order LH-67091 will not pair with my phone.
+T5019,Nov 02 2026 22:50,EMAIL,zoe.23@example.com,France,Shipping,High,£40.88,90,5,yes,Tracking link broken,  The  tracking  link for order LH-45182 shows an error page.   
+T5166,2026-11-15 06:51,Email,grace.80@example.com,U.K.,Faulty product,Normal,26.00,12,5,no,Missing parts,<p>The shelf from order LH-43593 arrived with missing screws.</p>
+T5292,2026-11-02 14:54,email,JON.39@EXAMPLE.COM,gb,shipping,low,44.33,85,4,FALSE,Where is my parcel?,"My order LH-69314 still has not arrived and the tracking has not changed for five days.
+
+--
+Jon | Tel: 07700 900160"
+T5240,2026-11-07 04:22,email ,AMY.87@EXAMPLE.COM,United Kingdom,product_issue,,£14.15,63,3,No,Kettle stopped working,The kettle from order LH-41572 stopped working after one week.
+T5180,2026-11-08 09:55,Live Chat,ben.94@example.com,Germany,returns,,21.99,119,2,TRUE,Refund not received,"<p>I returned order LH-29644 two weeks ago and I am still waiting for my refund.</p>
+
+Thanks,
+Ben"
+T5137,2026-11-05 21:18,Phone,hari.70@example.com,Ireland,login issue,normal,£35.66,-,0,TRUE,Change my email address,How do I change the email address on my account?
+T5108,2026-11-13 00:06,Email,farid.29@example.com,ireland,Delivery,high,119.53,8,,Yes,Where is my parcel?,<p>My order LH-14252 still has not arrived and the tracking has not changed for five days.</p>
+T5182,2026-11-04 20:30,Live Chat,kemi.92@example.com,United Kingdom,Product issue,High,£42.87,-1,0,yes,Kettle stopped working,The kettle from order LH-45079 stopped working after one week.
+T5190,2026-11-12 18:11,chat,isla.11@example.com,uk ,delivery,normal,79.82,40,N/A,yes,Where is my parcel?,"  My  order  LH-58392 still has not arrived and the tracking has not changed for five days.   
+
+Thanks,
+Isla"
+T5084,Nov 07 2026 08:57,E-mail,raj.30@example.com,uk ,account,normal,41.94,121,0,FALSE,Change my email address,<p>How do I change the email address on my account?</p>
+T5187,09/11/2026 17:44,E-mail,amy.61@example.com,gb,Login,normal,50.36,114,4,TRUE,Change my email address,<p>How do I change the email address on my account?</p>
+T5233,2026-11-12 18:45,email,FARID.68@EXAMPLE.COM,ireland,account,normal,£82.73,84,4,1,Change my email address,  How  do  I change the email address on my account?   
+T5291,2026-11-07 08:16,Live Chat,sara.98@example.com,Deutschland,BILLING,low,27.75,19,5,TRUE,Charged twice,I was charged twice for order LH-46698. Please fix this urgently.
+T5285,2026-11-15 17:45,live chat,ben.35@example.com,IE,delivery,normal,£71.99,,N/A,TRUE,Delivery to wrong address,"The courier says order LH-49315 was delivered but nothing came to my address.
+
+--
+Ben | Tel: 07700 900470"
+T5052,Nov 11 2026 20:52,web,priya.57@example.com,U.K.,Refund,normal,120.29,27,,yes,Cancel my order,"  <p>Please  cancel  order LH-39136, I ordered it by mistake.</p>   "
+T5305,Nov 06 2026 23:40,chat,tom.60@example.com,U.K.,Shipping,urgent,£17.76,52,N/A,yes,Delivery to wrong address,"The courier says order LH-24596 was delivered but nothing came to my address.
+
+Thanks,
+Tom"
+T5278,2026-11-08 06:43,EMAIL,hari.27@example.com,U.K.,Account,,48.30,194,5,no,Change my email address,How do I change the email address on my account?
+T5149,2026-11-08 13:52,phone,GRACE.35@EXAMPLE.COM,ireland,product_issue,high,£11.45,202 min,,no,Headphones not pairing,"<p>The headphones from order LH-52759 will not pair with my phone.</p>
+
+Sent from my iPhone"
+T5117,2026-11-14 11:19,email,isla.93@example.com,UK,shipping ,normal,£45,66,N/A,TRUE,Where is my parcel?,My order LH-64179 still has not arrived and the tracking has not changed for five days.
+T5024,13/11/2026 21:55,email,isla.44@example.com,United Kingdom,Login,normal,11.00,48,4,No,Delete my account,"  Please  delete  my account and my personal data.   
+
+--
+Isla | Tel: 07700 900777"
+T5036,10/11/2026 00:11,chat,grace.31@example.com,UK,Account,normal,£66.16,97,5,No,Change my email address,How do I change the email address on my account?
+T5099,2026-11-09 16:53,web,tom.55@example.com,U.K.,product_issue,normal,£28.06,101,5,yes,Headphones not pairing,The headphones from order LH-22789 will not pair with my phone.
+T5186,2026-11-09 15:11,telephone,grace.40@example.com,ireland,Product issue,low,,115,N/A,No,Kettle stopped working,"The kettle from order LH-96640 stopped working after one week.
+
+Thanks,
+Grace"
+T5151,2026-11-13 11:17,Web form,raj.69@example.com,United Kingdom,Payment,high,£7.90,146,4,no,VAT invoice needed,"Can you send me a VAT invoice for order LH-70469?
+
+Sent from my iPhone"
+T5041,2026-11-03 03:10,Email,kemi.62@example.com,United Kingdom,Shipping,normal,65.33,11,5,FALSE,Where is my parcel?,"My order LH-53097 still has not arrived and the tracking has not changed for five days.
+
+Thanks,
+Kemi"
+T5194,05/11/2026 20:06,Phone,jon.82@example.com,uk ,login issue,high,36.86,161,5,Yes,Change my email address,"<p>How do I change the email address on my account?</p>
+
+Thanks,
+Jon"
+T5064,04/11/2026 02:50,web form,sara.52@example.com,Germany,,low,£10.13,99,N/A,No,Tracking link broken,"The tracking link for order LH-70653 shows an error page.
+
+--
+Sara | Tel: 07700 900787"
+T5275,Nov 08 2026 08:21,Phone,omar.21@example.com,uk ,Product issue,normal,£97.23,71 min,5,Y,Headphones not pairing,"  The  headphones  from order LH-85163 will not pair with my phone.   
+
+--
+Omar | Tel: 07700 900699"
+T5236,10/11/2026 15:35,E-mail,omar.68@example.com,gb,Refund,normal,£69.59,41,4,1,How do I return this?,"<p>I want to send back order LH-78464, it is the wrong size.</p>"
+T5023,09/11/2026 17:58,email ,isla.16@example.com,U.K.,billing,Normal,£39,72,5,TRUE,Discount code did not work,<p>My discount code was not applied to order LH-27727.</p>
+T5136,2026-11-05 22:43,web form,priya.44@example.com,IE,shipping,Normal,51.31,166,4,No,Where is my parcel?,"My order LH-78233 still has not arrived and the tracking has not changed for five days.
+
+Sent from my iPhone"
+T5177,11/11/2026 13:54,E-mail,hari.16@example.com,FR,billing,normal,£31.75,,5,1,Discount code did not work,"  My  discount  code was not applied to order LH-59035.   
+
+Thanks,
+Hari"
+T5184,2026-11-08 00:37,chat,raj.76@example.com,U.K.,Delivery,normal,£14.89,169,,1,Where is my parcel?,  <p>My  order  LH-12616 still has not arrived and the tracking has not changed for five days.</p>   
+T5050,2026-11-10 07:50,E-mail,SARA.47@EXAMPLE.COM,gb,,low,£116.29,65,N/A,yes,Cannot log in,"I cannot log in to my account, the password reset email never arrives."
+T5195,Nov 03 2026 03:47,Live Chat,nina.11@example.com,United Kingdom,,Normal,£21,165,5,yes,Charged twice,<p>I was charged twice for order LH-65668. Please fix this urgently.</p>
+T5307,2026-11-11 20:34,chat,GRACE.11@EXAMPLE.COM,gb,Payment,low,71.89,52,2,no,VAT invoice needed,"<p>Can you send me a VAT invoice for order LH-31204?</p>
+
+--
+Grace | Tel: 07700 900991"
+T5008,2026-11-13 02:15,web,tom.57@example.com,uk ,Billing,high,20.49,37,N/A,Yes,Discount code did not work,"My discount code was not applied to order LH-75428.
+
+Sent from my iPhone"
+T5173,11/11/2026 00:37,Chat,isla.64@example.com,United Kingdom,Billing,normal,£103.49,44,0,no,VAT invoice needed,Can you send me a VAT invoice for order LH-52831?
+T5111,2026-11-11 07:33,live chat,dev.75@example.com,UK,BILLING,normal,£9.80,57,4,Yes,VAT invoice needed,"Can you send me a VAT invoice for order LH-74818?
+
+Thanks,
+Dev"
+T5080,2026-11-03 13:27,email ,zoe.79@example.com,france,shipping,normal,38.81,70,0,TRUE,Where is my parcel?,"  My  order  LH-15514 still has not arrived and the tracking has not changed for five days.   
+
+Thanks,
+Zoe"
+T5296,2026-11-12 22:33,telephone,tom.37@example.com,France,BILLING,normal,£108.67,248,,FALSE,Charged twice,I was charged twice for order LH-49920. Please fix this urgently.
+T5175,16/11/2026 07:40,email ,liam.55@example.com,DE,Shipping,high,24.99,56,N/A,yes,Tracking link broken,"The tracking link for order LH-20789 shows an error page.
+
+Sent from my iPhone"
+T5165,Nov 06 2026 18:43,Email,priya.21@example.com,uk ,Refund,low,£22.50,97,4,Yes,How do I return this?,"I want to send back order LH-28283, it is the wrong size."
+T5082,2026-11-05 10:42,Chat,zoe.46@example.com,United Kingdom,Refunds,low,25.51,23,N/A,TRUE,How do I return this?,"I want to send back order LH-17803, it is the wrong size.
+
+--
+Zoe | Tel: 07700 900575"
+T5004,Nov 08 2026 10:44,E-mail,GRACE.46@EXAMPLE.COM,france,Refunds,normal,£17.54,84,0,no,How do I return this?,"  I  want  to send back order LH-12773, it is the wrong size.   "
+T5143,2026-11-05 13:51,EMAIL,NINA.32@EXAMPLE.COM,UK,Billing,normal,105.93,-1,4,FALSE,Discount code did not work,  My  discount  code was not applied to order LH-15828.   
+T5230,2026-11-13 19:07,E-mail,liam.93@example.com,United Kingdom,,low,£11.58,,0,No,Missing parts,<p>The shelf from order LH-30827 arrived with missing screws.</p>
+T5113,10/11/2026 01:33,WEB,ZOE.67@EXAMPLE.COM,U.K.,product_issue,high,n/a,134,,1,Kettle stopped working,"The kettle from order LH-56992 stopped working after one week.
+
+--
+Zoe | Tel: 07700 900801"
+T5215,2026-11-05 08:01,Live Chat,omar.98@example.com,U.K.,Payment,high,£18.28,45,4,Y,Charged twice,"I was charged twice for order LH-61267. Please fix this urgently.
+
+Thanks,
+Omar"
+T5274,2026-11-03 23:18,email ,amy.12@example.com,UK,Delivery,low,£3.96,12,4,no,Tracking link broken,  The  tracking  link for order LH-25585 shows an error page.   
+T5102,2026-11-02 13:39,Live Chat,priya.60@example.com,Deutschland,Payment,normal,25.41,117,,yes,VAT invoice needed,<p>Can you send me a VAT invoice for order LH-99777?</p>
+T5288,Nov 13 2026 17:23,EMAIL,kemi.48@example.com,gb,Shipping,normal,97.63,175,1,No,Where is my parcel?,My order LH-60117 still has not arrived and the tracking has not changed for five days.
+T5014,Nov 03 2026 17:18,web,nina.44@example.com,DE,Delivery,low,45.19,60,5,TRUE,Delivery to wrong address,"The courier says order LH-93234 was delivered but nothing came to my address.
+
+--
+Nina | Tel: 07700 900804"
+T5259,2026-11-15 16:32,Phone,tom.17@example.com,uk ,delivery,normal,33.71,106,3,yes,Where is my parcel?,"My order LH-26482 still has not arrived and the tracking has not changed for five days.
+
+--
+Tom | Tel: 07700 900712"
+T5120,Nov 05 2026 14:39,Chat,isla.81@example.com,U.K.,Faulty product,,46.04,-1,3,TRUE,Missing parts,  The  shelf  from order LH-25959 arrived with missing screws.   
+T5112,2026-11-06 23:00,EMAIL,hari.81@example.com,uk ,,normal,23.07,239,,No,Discount code did not work,<p>My discount code was not applied to order LH-33831.</p>
+T5048,2026-11-06 07:15,WEB,farid.95@example.com,uk ,Delivery,normal,unknown,7,5,Y,Tracking link broken,<p>The tracking link for order LH-22478 shows an error page.</p>
+T5016,2026-11-10 11:08,WEB,omar.52@example.com,gb,shipping ,,24.18,119 min,4,yes,Delivery to wrong address,"<p>The courier says order LH-65967 was delivered but nothing came to my address.</p>
+
+Sent from my iPhone"
+T5017,Nov 15 2026 08:53,email,chloe.17@example.com,gb,returns,normal,72.04,-,0,Yes,Refund not received,"  I  returned  order LH-63962 two weeks ago and I am still waiting for my refund.   
+
+Thanks,
+Chloe"
+T5217,15/11/2026 12:02,Email,hari.45@example.com,UK,Account,normal,69.01,12,0,TRUE,Delete my account,<p>Please delete my account and my personal data.</p>
+T5303,Nov 14 2026 07:45,WEB,maya.65@example.com,United Kingdom,,urgent,£20,43,4,no,Cancel my order,"<p>Please cancel order LH-71743, I ordered it by mistake.</p>"
+T5045,03/11/2026 03:11,Chat,grace.50@example.com,IE,Delivery,low,£133,31,N/A,yes,Delivery to wrong address,  <p>The  courier  says order LH-93861 was delivered but nothing came to my address.</p>   
+T5280,2026-11-09 21:23,email,dev.18@example.com,uk ,Account,normal,46.16,3,4,FALSE,Change my email address,"How do I change the email address on my account?
+
+--
+Dev | Tel: 07700 900540"
+T5053,2026-11-02 16:51,web,dev.65@example.com,france,,normal,£21.14,66,0,1,Kettle stopped working,"The kettle from order LH-40798 stopped working after one week.
+
+Sent from my iPhone"
+T5072,2026-11-10 22:30,E-mail,liam.47@example.com,U.K.,Refund,high,22.98,21,5,Yes,Cancel my order,"<p>Please cancel order LH-99508, I ordered it by mistake.</p>
+
+--
+Liam | Tel: 07700 900921"
+T5115,2026-11-02 08:00,EMAIL,kemi.35@example.com,gb,,normal,,129,4,0,Charged twice,  I  was  charged twice for order LH-38462. Please fix this urgently.   
+T5126,2026-11-15 10:08,Web form,liam.98@example.com,United Kingdom,Login,Normal,12.92,52,0,No,Delete my account,  Please  delete  my account and my personal data.   
+T5141,Nov 06 2026 23:40,chat,tom.60@example.com,U.K.,Shipping,urgent,£17.76,52,N/A,yes,Delivery to wrong address,"The courier says order LH-24596 was delivered but nothing came to my address.
+
+Thanks,
+Tom"
+T5013,2026-11-05 01:27,email,ben.60@example.com,uk ,,Normal,£41.44,,3,Yes,Where is my parcel?,  My  order  LH-73812 still has not arrived and the tracking has not changed for five days.   
+T5058,04/11/2026 03:01,Email,jon.44@example.com,U.K.,refund,low,16.43,49,N/A,FALSE,Cancel my order,"Please cancel order LH-62627, I ordered it by mistake.
+
+Thanks,
+Jon"

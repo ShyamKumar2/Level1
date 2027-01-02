@@ -1,0 +1,131 @@
+question_id,question,expected_answer,category,difficulty,source_article,author,created_at
+Q049,Tell me how many days do I have to return an item?,30 days,refund,med,how-to-return-an-item,Reena,2026-11-18
+Q019,How many days do I have to return an item please?,30 days,returns,3,how-to-return-an-item,SAM ,2026-11-15
+Q040,Quick question: how long is a password reset link valid?,30 minutes,login,hard,resetting-your-password,SAM ,2026-10-05
+Q082,"Hi, why was I charged twice?",Usually a temporary hold that disappears within 3 working days,Billing,Medium,charged-twice,SAM ,07/10/2026
+Q025,How long is a password reset link valid please?,30 minutes,account,easy,resetting-your-password,li,2026-10-21
+Q092,When does express delivery arrive today?,The next working day if ordered before 2 pm,delivery,hard,,sam,2026-10-03
+Q999,?,,,,,sam,2026-11-30
+Q031,Quick question: how long does standard delivery take?,,shipping,Medium,delivery-times,Reena,2026-10-03
+Q052,Why was I charged twice? Thanks.,Usually a temporary hold that disappears within 3 working days,Billing,Hard,charged-twice,sam,2026-11-02
+Q090,"Hi, what if a flat-pack item has missing parts?",Send the part number and we send it free,product_issue,hard,missing-parts,Reena,2026-10-08
+Q062,When does express delivery arrive? I need to know.,The next working day if ordered before 2 pm,Shipping,HARD,delivery-times,reena,2026-11-02
+Q067,Why was I charged twice? I need to know.,Usually a temporary hold that disappears within 3 working days,billing,HARD,,li,22/10/2026
+Q116,How do I change the email address? ,"Account settings, then Change email",account,easy,changing-your-email-address,reena,2026-10-30
+Q109,How many days do I have to return an item? ,30 days,Refund,3,how-to-return-an-item,Reena,2026-11-02
+Q046,Tell me how long does standard delivery take?,3 to 5 working days,delivery,HARD,delivery-times,li,2026-10-10
+Q095,How fast is a refund paid today?,Within 5 working days after the item reaches the warehouse,refund,hard,refund-times,SAM ,2026-10-09
+Q056,Tell me how do I change my email address?,,account,E,,SAM ,2026-11-11
+Q064,How many days do I have to return an item? I need to know.,,returns,hard,how-to-return-an-item,li,2026-10-10
+Q128,  HOW LONG DOES STANDARD DELIVERY TAKE TODAY?  ,3 to 5 working days,Shipping,medium,delivery-times,li,13/10/2026
+Q004,How many days do I have to return an item?,30 days,returns,easy ,how-to-return-an-item,sam,2026-10-06
+Q030,What if a flat-pack item has missing parts please?,Send the part number and we send it free,product_issue,medium,missing-parts,sam,2026-11-16
+Q108,How long until tracking updates? ,Up to 24 hours,Shipping,HARD,tracking-your-parcel,SAM ,2026-11-04
+Q100,How long is a password reset link valid today?,30 minutes,login,medium,resetting-your-password,sam,28/11/2026
+Q029,How long is the warranty on electrical items please?,2 years,Product issue,med,warranty,li,2026-10-31
+Q022,Why was I charged twice please?,,billing,medium,charged-twice,Reena,2026-11-22
+Q042,Quick question: how long does account deletion take?,Confirmed by email within 30 days,login,E,,li,2026-10-14
+Q026,How do I change my email address please?,"Account settings, then Change email",account,med,changing-your-email-address,sam,2026-10-14
+Q099,Can I use two discount codes today?,"No, one code per order",billing,hard,discount-codes,SAM ,2026-11-23
+Q004,How many days do I have to return an item?,30 days,returns,easy ,how-to-return-an-item,sam,2026-10-06
+Q072,How long does account deletion take? I need to know.,Confirmed by email within 30 days,account,medium,deleting-your-account,reena,2026-11-01
+Q088,"Hi, how do I re-pair my headphones?","Hold power for 7 seconds until the light flashes blue, then pair again",product,easy,bluetooth-pairing-problems,sam,22/10/2026
+Q094,How many days do I have to return an item today?,30 days,returns,1,how-to-return-an-item,sam,2026-11-28
+Q075,What if a flat-pack item has missing parts? I need to know.,Send the part number and we send it free,Product issue,3,missing-parts,SAM ,2026-10-28
+Q011,How do I change my email address?,"Account settings, then Change email",login,E,changing-your-email-address,sam,06/10/2026
+Q127,  HOW LONG DOES STANDARD DELIVERY TAKE? I NEED TO KNOW.  ,3 to 5 working days,delivery,easy ,delivery-times,sam,2026-11-23
+Q050,Tell me how fast is a refund paid?,Within 5 working days after the item reaches the warehouse,returns,easy ,refund-times,reena,2026-11-11
+Q081,"Hi, can I cancel an order after it is packed?","No, only until it is packed",returns,med,cancelling-an-order,reena,10/10/2026
+Q051,Can I cancel an order after it is packed? Thanks.,"No, only until it is packed",returns,Hard,cancelling-an-order,sam,2026-10-14
+Q104,How long is the warranty on electrical items today?,2 years,product_issue,Medium,warranty,reena,2026-10-31
+Q076,"Hi, how long does standard delivery take?",3 to 5 working days,shipping,Hard,delivery-times,SAM ,27/11/2026
+Q016,How long does standard delivery take please?,3 to 5 working days,delivery,Medium,delivery-times,Reena,08/11/2026
+Q089,"Hi, how long is the warranty on electrical items?",2 years,product_issue,easy,warranty,Reena,2026-11-10
+Q023,Where do I find my VAT invoice please?,In your account under Orders,Billing,E,vat-invoices,SAM ,15/10/2026
+Q047,When does express delivery arrive? Thanks.,The next working day if ordered before 2 pm,delivery,1,delivery-times,reena,2026-10-31
+Q053,Where do I find my VAT invoice? Thanks.,In your account under Orders,Billing,Easy,vat-invoices,li,2026-10-10
+Q087,"Hi, how long does account deletion take?",Confirmed by email within 30 days,account,3,deleting-your-account,li,12/10/2026
+Q101,How do I change my email address today?,"Account settings, then Change email",account,HARD,changing-your-email-address,reena,2026-11-05
+Q110,How fast is a refund paid? ,Within 5 working days after the item reaches the warehouse,Refund,Easy,refund-times,Reena,2026-11-18
+Q115,How long is a password reset link valid? ,30 minutes,account,hard,resetting-your-password,reena,2026-11-02
+Q060,What if a flat-pack item has missing parts? Thanks.,Send the part number and we send it free,product,2,missing-parts,sam,2026-10-02
+Q126,  CAN I CANCEL AN ORDER AFTER IT IS PACKED?  ,"No, only until it is packed",refund,hard,cancelling-an-order,li,2026-11-24
+Q038,Quick question: where do I find my VAT invoice?,In your account under Orders,billing,medium,,SAM ,18/11/2026
+Q024,Can I use two discount codes please?,"No, one code per order",billing,E,discount-codes,Reena,2026-11-08
+Q054,Can I use two discount codes? Thanks.,"No, one code per order",Billing,easy ,discount-codes,sam,12/11/2026
+Q003,How long until tracking updates?,,delivery,Easy,tracking-your-parcel,SAM ,2026-10-07
+Q102,How long does account deletion take today?,Confirmed by email within 30 days,account,med,deleting-your-account,SAM ,2026-11-08
+Q117,How long does account deletion take? ,Confirmed by email within 30 days,account,easy ,deleting-your-account,SAM ,09/11/2026
+Q058,Tell me how do I re-pair my headphones?,"Hold power for 7 seconds until the light flashes blue, then pair again",Product issue,Easy,,li,2026-10-22
+Q111,Can I cancel an order after it is packed? ,"No, only until it is packed",returns,HARD,cancelling-an-order,sam,15/11/2026
+Q066,Can I cancel an order after it is packed? I need to know.,"No, only until it is packed",returns,hard,,Reena,2026-10-22
+Q061,How long does standard delivery take? I need to know.,3 to 5 working days,delivery,easy ,delivery-times,sam,2026-11-23
+Q005,How fast is a refund paid?,Within 5 working days after the item reaches the warehouse,Refund,1,refund-times,li,2026-11-04
+Q008,Where do I find my VAT invoice?,In your account under Orders,billing,easy ,vat-invoices,SAM ,21/10/2026
+Q098,Where do I find my VAT invoice today?,In your account under Orders,Billing,Hard,vat-invoices,SAM ,2026-10-09
+Q074,How long is the warranty on electrical items? I need to know.,2 years,product,medium,warranty,li,2026-10-27
+Q105,What if a flat-pack item has missing parts today?,Send the part number and we send it free,product,medium,missing-parts,li,2026-11-15
+Q106,How long does standard delivery take? ,3 to 5 working days,Shipping,2,delivery-times,sam,07/10/2026
+Q078,"Hi, how long until tracking updates?",,Shipping,med,tracking-your-parcel,SAM ,2026-10-07
+Q112,Why was I charged twice? ,,billing,3,charged-twice,sam,2026-11-29
+Q043,Quick question: how do I re-pair my headphones?,"Hold power for 7 seconds until the light flashes blue, then pair again",Product issue,Easy,bluetooth-pairing-problems,sam,2026-11-01
+Q001,How long does standard delivery take?,3 to 5 working days,shipping,3,delivery-times,li,28/10/2026
+Q006,Can I cancel an order after it is packed?,"No, only until it is packed",refund,hard,cancelling-an-order,li,2026-11-24
+Q036,Quick question: can I cancel an order after it is packed?,"No, only until it is packed",Refund,easy,cancelling-an-order,reena,2026-11-05
+Q055,Tell me how long is a password reset link valid?,30 minutes,login,1,,li,2026-10-07
+Q012,How long does account deletion take?,Confirmed by email within 30 days,Account,E,deleting-your-account,li,31/10/2026
+Q007,Why was I charged twice?,,Billing,hard,,sam,2026-11-03
+Q033,Quick question: how long until tracking updates?,Up to 24 hours,delivery,medium,tracking-your-parcel,reena,2026-10-22
+Q063,How long until tracking updates? I need to know.,Up to 24 hours,Shipping,med,,reena,2026-10-20
+Q114,Can I use two discount codes? ,"No, one code per order",Billing,Medium,discount-codes,Reena,21/10/2026
+Q103,How do I re-pair my headphones today?,"Hold power for 7 seconds until the light flashes blue, then pair again",product,Hard,bluetooth-pairing-problems,SAM ,14/10/2026
+Q083,"Hi, where do I find my VAT invoice?",In your account under Orders,Billing,1,vat-invoices,Reena,2026-11-05
+Q044,Quick question: how long is the warranty on electrical items?,2 years,product_issue,Easy,warranty,sam,31/10/2026
+Q027,How long does account deletion take please?,Confirmed by email within 30 days,Account,1,deleting-your-account,SAM ,01/10/2026
+Q078,"Hi, how long until tracking updates?",,Shipping,med,tracking-your-parcel,SAM ,2026-10-07
+Q107,When does express delivery arrive? ,The next working day if ordered before 2 pm,shipping,easy ,delivery-times,sam,2026-10-27
+Q035,Quick question: how fast is a refund paid?,Within 5 working days after the item reaches the warehouse,Refund,easy,refund-times,sam,2026-11-11
+Q020,How fast is a refund paid please?,Within 5 working days after the item reaches the warehouse,returns,hard,refund-times,sam,2026-10-06
+Q096,Can I cancel an order after it is packed today?,"No, only until it is packed",refund,Medium,cancelling-an-order,sam,2026-11-22
+Q093,How long until tracking updates today?,Up to 24 hours,shipping,medium,tracking-your-parcel,SAM ,2026-10-21
+Q015,What if a flat-pack item has missing parts?,Send the part number and we send it free,product_issue,med,missing-parts,Reena,2026-11-23
+Q113,Where do I find the VAT invoice? ,In your account under Orders,Billing,hard,vat-invoices,SAM ,23/10/2026
+Q018,How long until tracking updates please?,Up to 24 hours,Shipping,hard,tracking-your-parcel,li,2026-11-27
+Q014,How long is the warranty on electrical items?,2 years,product,1,warranty,sam,2026-10-21
+Q085,"Hi, how long is a password reset link valid?",30 minutes,login,hard,resetting-your-password,SAM ,2026-10-21
+Q102,How long does account deletion take today?,Confirmed by email within 30 days,account,med,deleting-your-account,SAM ,2026-11-08
+Q071,How do I change my email address? I need to know.,"Account settings, then Change email",login,HARD,changing-your-email-address,li,25/10/2026
+Q086,"Hi, how do I change my email address?","Account settings, then Change email",account,hard,,li,10/11/2026
+Q019,How many days do I have to return an item please?,30 days,returns,3,how-to-return-an-item,SAM ,2026-11-15
+Q068,Where do I find my VAT invoice? I need to know.,In your account under Orders,Billing,Hard,,li,2026-11-04
+Q084,"Hi, can I use two discount codes?","No, one code per order",billing,Medium,discount-codes,reena,2026-11-19
+Q079,"Hi, how many days do I have to return an item?",,refund,easy,how-to-return-an-item,sam,2026-11-02
+Q039,Quick question: can I use two discount codes?,"No, one code per order",Billing,hard,discount-codes,sam,2026-11-17
+Q091,How long does standard delivery take today?,3 to 5 working days,Shipping,medium,delivery-times,li,13/10/2026
+Q070,How long is a password reset link valid? I need to know.,30 minutes,login,2,resetting-your-password,reena,2026-11-07
+Q057,Tell me how long does account deletion take?,Confirmed by email within 30 days,Account,easy,deleting-your-account,sam,2026-11-26
+Q021,Can I cancel an order after it is packed please?,,Refund,easy,cancelling-an-order,li,2026-10-18
+Q037,Quick question: why was I charged twice?,Usually a temporary hold that disappears within 3 working days,billing,Hard,charged-twice,sam,2026-11-05
+Q048,Tell me how long until tracking updates?,Up to 24 hours,shipping,Easy,tracking-your-parcel,SAM ,2026-10-03
+Q032,Quick question: when does express delivery arrive?,,shipping,hard,delivery-times,reena,2026-10-14
+Q009,Can I use two discount codes?,"No, one code per order",Billing,3,discount-codes,li,2026-11-25
+Q045,Quick question: what if a flat-pack item has missing parts?,Send the part number and we send it free,product_issue,Easy,,li,2026-11-09
+Q017,When does express delivery arrive please?,The next working day if ordered before 2 pm,Shipping,1,delivery-times,SAM ,2026-10-08
+Q998,test,test,shipping,easy,delivery-times,li,2026-11-30
+Q065,How fast is a refund paid? I need to know.,Within 5 working days after the item reaches the warehouse,Refund,Medium,refund-times,Reena,2026-11-25
+Q028,How do I re-pair my headphones please?,"Hold power for 7 seconds until the light flashes blue, then pair again",product,Medium,bluetooth-pairing-problems,sam,2026-10-30
+Q069,Can I use two discount codes? I need to know.,"No, one code per order",Billing,medium,discount-codes,SAM ,2026-11-24
+Q041,Quick question: how do I change my email address?,"Account settings, then Change email",account,hard,changing-your-email-address,SAM ,23/11/2026
+Q013,How do I re-pair my headphones?,"Hold power for 7 seconds until the light flashes blue, then pair again",Product issue,easy ,bluetooth-pairing-problems,sam,07/10/2026
+Q073,How do I re-pair my headphones? I need to know.,"Hold power for 7 seconds until the light flashes blue, then pair again",product,HARD,bluetooth-pairing-problems,sam,2026-11-01
+Q080,"Hi, how fast is a refund paid?",Within 5 working days after the item reaches the warehouse,Refund,E,refund-times,Reena,2026-11-07
+Q059,Tell me how long is the warranty on electrical items?,2 years,Product issue,easy ,warranty,Reena,2026-11-08
+Q002,When does express delivery arrive?,The next working day if ordered before 2 pm,shipping,Easy,delivery-times,Reena,01/10/2026
+Q010,How long is a password reset link valid?,30 minutes,account,Medium,resetting-your-password,SAM ,2026-10-24
+Q120,What if a flat-pack item has missing parts? ,,product,2,missing-parts,reena,2026-10-13
+Q097,Why was I charged twice today?,Usually a temporary hold that disappears within 3 working days,Billing,easy,charged-twice,reena,2026-10-01
+Q119,How long is the warranty on electrical items? ,2 years,product,Medium,warranty,SAM ,2026-10-05
+Q041,Quick question: how do I change my email address?,"Account settings, then Change email",account,hard,changing-your-email-address,SAM ,23/11/2026
+Q118,How do I re-pair the headphones? ,"Hold power for 7 seconds until the light flashes blue, then pair again",product_issue,easy,bluetooth-pairing-problems,SAM ,2026-10-13
+Q077,"Hi, when does express delivery arrive?",The next working day if ordered before 2 pm,delivery,Hard,delivery-times,reena,2026-11-21
+Q034,Quick question: how many days do I have to return an item?,30 days,returns,medium,how-to-return-an-item,li,2026-10-03
